@@ -1,0 +1,1331 @@
+{
+  "generatedAt": "2026-05-11T22:17:15.425Z",
+  "source": "C:\\Users\\Felipe S. Oliveira\\Documents\\Projects\\Divinity Path\\src\\data\\imported-quests.json",
+  "scope": "act-3-act-4",
+  "quests": {
+    "lady-o-war": {
+      "summary": "Dama da Guerra é uma missão em Divinity: Original Sin 2. Dama da Guerra é a missão principal do Ato 3, onde os jogadores precisarão encontrar uma maneira de colocar a Dama Vingadora em movimento. As missões são tarefas imersivas baseadas em histórias que guiam os jogadores pelo mundo de Rivellon.",
+      "objectives": [
+        "Encontre uma maneira de colocar a Dama Vingadora em movimento"
+      ],
+      "steps": [
+        "Consulte a página de origem para detalhar Dama da Guerra."
+      ],
+      "tips": [
+        "Quaisquer personagens que não estejam no seu grupo para a luta com Dallis serão MORTOS PERMANENTEMENTE e ficarão indisponíveis pelo resto do jogo. Portanto, antes de dizer a Malady que você está pronto para sair, certifique-se de ter escolhido os membros do grupo que deseja acompanhar pelo resto do jogo.",
+        "Tanto Dallis quanto a Figura Cloaked não podem ser mortos durante a luta no topo do Dama Vingadora. Quando seu HP atinge cerca de 400, Dallis ordena que todos recuem, deixando Malady terminar seu feitiço. Se algum deles for derrotado, The Reckoning irá aparecer em Dama Vingadora próximo ao grupo após sua visita ao Salão dos Ecos.",
+        "O cadáver perto da frente do deck tem um livro que você pode ler para obter a senha.",
+        "Os animais de estimação do Hammer que você encontrará na sala secreta são exatamente os mesmos presentes no encontro com Atusa, o que significa que se você matá-los lá, eles não aparecerão na sala secreta.",
+        "As balistas do lado oposto do baralho (longe dos inimigos) causam 10 vezes mais dano que as duas mais próximas. Você pode teletransportar Dallis para o centro onde os cadáveres estão após posicionar um de seus personagens lá e pode disparar por 3AP causando aproximadamente 900 de dano perfurante.",
+        "Há outra porta trancada na cabana de Dallis, pise na placa de pressão para revelar um botão atrás de uma estante. Pressione-o para abri-lo."
+      ]
+    },
+    "to-the-hall-of-echoes": {
+      "summary": "Para o Salão dos Ecos é uma missão em Divinity: Original Sin 2. Para o Salão dos Ecos é uma missão no Ato 3 onde os jogadores aprenderão uma nova habilidade e encontrarão os Sete Deuses. As missões são tarefas imersivas baseadas em histórias que guiam os jogadores pelo mundo de Rivellon.",
+      "objectives": [
+        "Fale com seu deus e aprenda a habilidade de abençoar."
+      ],
+      "steps": [
+        "Consulte a página de origem para detalhar To the Salão dos Ecos."
+      ],
+      "tips": [
+        "Notas, dicas e truques para To the Salão dos Ecos vão aqui...",
+        "Explore este lugar, uma ponte aparecerá quando você se aproximar da beira do abismo.",
+        "Fale com os deuses. (usando habilidade de bênção)",
+        "Você será teletransportado de volta para Dama Vingadora depois de falar com seu deus (depende da sua raça)",
+        "Fale com a Malady"
+      ]
+    },
+    "powerful-awakening": {
+      "summary": "Um Poderoso Despertar é uma missão em Divinity: Original Sin 2. Um Poderoso Despertar é a missão principal do Ato 4, onde os jogadores procuram um poderoso Meistr. As missões são tarefas imersivas baseadas em histórias que guiam os jogadores pelo mundo de Rivellon.",
+      "objectives": [
+        "Fale com Siva fora de Floresta Flutuante",
+        "Encontre Siva na casa dela em Floresta Flutuante",
+        "Fale com Siva, pressione o botão atrás da pintura perto do banheiro",
+        "Realize o ritual (só precisa ser feito uma vez se você conseguir 3 pontos de origem primeiro)",
+        "Vá para o Salão dos Ecos",
+        "Faça com que um mestre de origem aumente seu nível de origem"
+      ],
+      "steps": [
+        "Consulte a página de origem para detalhar Um Poderoso Despertar."
+      ],
+      "tips": [
+        "Cumprir a missão de cada mestre depois de obter o máximo de três pontos de origem lhe dará um livro de habilidades como recompensa. De menção especial é o livro de habilidades de Jahan, \"Summon Inner Demon\", pois este é o único método conhecido de obtê-lo.",
+        "O ensino de Hannag custará o Amigo dos Animais. Se você não cancelar a especificação deste talento com antecedência, ele será removido (efetivamente reduz seu talento em 1).",
+        "Você também pode aprender Vampirismo de Essência no próximo Ato se rejeitar ou matar todos os mestres de origem.",
+        "Se você rejeitar ou matar todos os mestres de origem sem aumentar seu nível de origem, ficará preso em 1 ponto de origem pelo resto do jogo. Isso é necessário para obter a conquista “Ilha de Último Recurso”. Isto também terá consequências negativas para Malady mais tarde no jogo.",
+        "O fonte anão morto-vivo chamado Mordus pode treiná-lo. Na missão Sombra Sobre Floresta Flutuante você aprende que Mordus está escondido na Caverna dos Naufragios, se você prometer poupar a vida dele após a batalha, ele lhe ensinará a dominar a fonte comendo um coração vazio. Você pode manter sua palavra ou matá-lo depois, se desejar.",
+        "Se você ajudar Higba na missão The Missing Mestres, ele lhe dirá a localização do mestre fonte Hannag. Ela pode ser encontrada em uma ruína em Bosque do Claustro. Se você ajudá-la a lidar com os mestres, ela se oferecerá para lhe ensinar a fonte em troca de salvar seu aprendiz na missão On the Ropes.",
+        "Se você matar Roost (missão pessoal de Sebille ou Ifan ben-Mezd) na serraria e resgatar Saheila, ela lhe ensinará a fonte.",
+        "Ryker, o lobo assassino solitário da Mansão Jardim de Pedra, também pode aumentar sua fonte de poder. Você precisa ajudá-lo em uma missão em A Generous Offer (explore a mina Pocos Negros e recupere um tablet do Ancient Temple).",
+        "Outra forma de aumentar seu nível de fonte é ajudar Almira. Você pode encontrá-la no canto superior direito do mapa, acima do Paradise Downs Waypoint (nota: são necessários vários 'saltos' para chegar à casa dela). Ela exigirá que você mate o Harbinger of Doom (ele pode ser encontrado a oeste de sua localização) ou simplesmente acompanhe ela e o ex-mestre Mihaly de Paradise Downs. Veja: Missão Amantes Improváveis.",
+        "O demônio da Ilha Bloodmoon, o Advogado, também pode lhe ensinar a fonte se você prometer a ele que matará os membros do Anel Negro perto da árvore ancestral élfica (nota: você só precisa prometer, não há necessidade de matar ninguém antes de obter o ponto de origem, isso pode ser feito depois).",
+        "Se você matar o Advogado, poderá deixar o caçador de demônios Jahan lhe ensinar a fonte. Você também pode completar a missão do Advogado antes de matá-lo para maximizar o ganho de XP. Veja: Uma missão de Caçador de Coisas Perversas."
+      ]
+    },
+    "the-wrecked-caravan": {
+      "summary": "A Caravana Naufragada é uma Missão em Divinity: Original Sin 2. Uma breve descrição vai aqui.",
+      "objectives": [
+        "Investigue a Caverna do Destruidor e descubra para onde os Criaturas do Vazio levaram os sourcerers."
+      ],
+      "steps": [
+        "Esta missão é adquirida quando você encontra uma caravana de mestres invadida em Costa do Ceifador.",
+        "Fale com o sobrevivente, você aprenderá que os Criaturas do Vazio levaram o fonte capturado para algum lugar conhecido como caverna dos destruidores. Se você já aprendeu a Visão Espiritual, lance-a para encontrar mais informações.",
+        "Ao explorar a Caverna do Demolidor, você descobrirá que os Essencialistas cativos da caravana foram levados por Criaturas do Vazio.",
+        "Depois de falar com Reimond, relate ao mestre Julian o que aconteceu com a caravana. (Você pode dizer a eles que é o anão ou o Criaturas do Vazio atacou a Caravana)",
+        "Alternativamente, você poderia contar a Lohar o que aconteceu com a caravana."
+      ],
+      "tips": [
+        "1. Fale com a sobrevivente da caravana para conseguir a missão (você pode matá-la depois, ela não aparecerá mais tarde no jogo) 2. Aprenda visão espiritual com siva 3. De volta à caravana. Fale com o espírito 4. Fale com Lohar por 6k 5. Reimond por 2k 6. Julian por 6k + 2k e então prossiga para a missão da lei e da ordem. Se você falar com Julian 1st, Lohar saberá disso e você não ganhará nenhuma experiência + ele precisará de persuasão para aprender a fonte com ele. Você não pode matar reimond em madeira flutuante neste caso, faça isso em buracos negros.",
+        "???"
+      ]
+    },
+    "the-law-of-the-order": {
+      "summary": "A Lei da Ordem é uma Missão em Divinity: Original Sin 2.",
+      "objectives": [
+        "Investigue o envolvimento do Anão Lohar em Floresta Flutuante",
+        "Encontre evidências",
+        "Relate isso aos magistrados"
+      ],
+      "steps": [
+        "Esta missão é adquirida falando com Mestre Reimond em Floresta Flutuante. Fale com Mestre Julian para obter instruções mais específicas imediatamente após falar com Reimond. Lohar, o chefe da gangue local, pode fornecer algumas informações úteis, desde que você tome cuidado. Ele pode ser encontrado em Taverna subterranea. Em Floresta Flutuante Fishery, você pode aprender que peixes contaminados pelo vazio são comprados por alguém em Arx conversando com Brayton Barnes.",
+        "Se você entregar a nota de Mordus para Lohar na missão Sombra Sobre Floresta Flutuante, você descobrirá que os homens de Lohar roubaram a carga de alguns Mestres. Nas profundezas da Caverna dos Naufragios, você pode encontrar algumas cartas e um manifesto do navio, mencionando que um dispositivo de entrega do Deathfog foi roubado. Depois de derrotar Mordus, siga para o norte até a saída da caverna. Perto da saída, no lado leste, você passará por uma sala aberta com uma carta da Rainha Anã. Pegue-o e leia-o para que a missão seja atualizada.",
+        "Você então terá que decidir como completar a missão.",
+        "Se você entregar a carta a Lohar, a missão será encerrada, com algumas recompensas modestas e nenhuma experiência adicional. Este é o caminho mais seguro a seguir e não prejudica o relacionamento com ninguém. No entanto, tem menos história e oferece a menor recompensa material.",
+        "Se você entregá-lo ao Mestre Julian, ele lhe dará a chave de um baú no quartel com um conteúdo interessante. Ele então pedirá que você mate Lohar e traga sua cabeça (submissão No Small Mercies). Matar Lohar concede 5.000 EXP, e seu cadáver tem um bom saque além da cabeça. Trazer a cabeça para Mestre Julian rende 9.000 EXP adicionais e alguns itens legais (épicos), e fecha a missão.",
+        "Aviso: Este caminho transforma todos na Taverna subterranea em inimigos se eles virem você lutando com Lohar, o que significa que você perderá acesso a alguns comerciantes.",
+        "Como terceira opção, você pode falar primeiro com Lohar, mas se recusar a entregar a carta a ele. Ele irá atacar você. Depois de matá-lo (e qualquer capanga que notar a luta), você pode dar ao Mestre Julian a carta e a cabeça para encerrar a missão e coletar todas as suas recompensas. Isso evita o problema acima.",
+        "Cuidado: Se você comer a cabeça de Lohar antes de entregar a carta ao Mestre Julian, isso não impedirá o encerramento da missão e você ainda receberá a chave do baú, mas o Mestre Julian ficará descontente com você e você não receberá EXP extra e itens adicionais.",
+        "Dicas e truques:",
+        "Se você usar a terceira opção, você receberá 35k exp no total se também matar Mestre Reimond.",
+        "Observe que tendo Beast como membro (recrutado) do grupo, ao ameaçar cortar a cabeça de Lohar, Beast ameaça deixar o grupo a menos que você o poupe.",
+        "Se você for ao Floresta Flutuante Fishery, há uma escotilha escondida que leva a um porão, localizado onde está o cachorro. O porão está cheio de armadilhas e tem itens decentes. No final do porão (que fica do outro lado da porta), há um Barril Marcado com armas Soulforged para você saquear. Abrir a caixa revelará que os anões estavam transportando contrabando. Você pode teletransportar a chave para pular as armadilhas. Há também um baú trancado contendo um pergaminho Criaturas do Vazio Fish Exchange.",
+        "Saquear as armas gerará muitos Voidlings, então certifique-se de ter todo o seu grupo com você. Felizmente, os Voidlings são extremamente fracos para disparar e há muitos barris ao redor, então sinta-se à vontade para acender toda a área para uma limpeza fácil de AoE. Todos os Voidlings oferecem itens muito bons, fazendo com que a luta valha a pena.",
+        "Bug: Se você matou Mordus e obteve seu amuleto, você não poderá entregar a nota a Lohar, pois a missão Sombra Sobre Floresta Flutuante terá precedência e impedirá que você veja a opção de dar a nota a Lohar. Se você disser a Lohar para lidar com o Deathfog sozinho, ele irá embora, tornando esta missão impossível de ser concluída, exceto entregando o bilhete ao Mestre Julian, que apenas lhe dirá para encontrar e matar Lohar. Em vez de dizer a Lohar para resolver o problema sozinho, você deve se oferecer para ir até Arx e corrigir o problema para ele, ou então ele partirá depois que você lhe der o amuleto de Mordus e você não poderá entregar o bilhete a ele. *Isso parece ter sido corrigido na edição Definitiva (basta falar com ele novamente após entregar o amuleto e a opção de diálogo sobre o bilhete aparecerá). No entanto, a opção 3 acima não funciona mais e todos os personagens da Taverna subterranea se tornarão hostis contra você.",
+        "Bug 2: Houve muitos relatos de que é fácil perder a nota porque ela não foi designada como um item de missão (e, portanto, não é imune a alterações), então certifique-se de completar esta missão o mais rápido possível para evitar essa situação."
+      ],
+      "tips": []
+    },
+    "a-man-and-his-dog": {
+      "summary": "Um homem e seu cachorro são uma missão em Divinity: Original Sin 2. Você encontra um homem e seu cachorro doente, você vai jogar uma moeda e seguir em frente ou ficar por aqui e saber a história completa?",
+      "objectives": [
+        "Fale com o homem ou com seu cachorro (é necessário Amigo dos Animais).",
+        "Enfrente o mendigo.",
+        "Se você ajudou o cachorro, encontre-o no cemitério.",
+        "Investigue as informações de Rusty."
+      ],
+      "steps": [
+        "Em Floresta Flutuante, bem próximo ao waypoint, há um mendigo com um cachorro doente. Se você tem talento como Amigo dos Animais, você pode acariciar o cachorro e curá-lo, então você pode deixá-lo saber que é seu dono que o machuca. Assim que o cachorro fugir, você o encontrará no cemitério. Quando você falar com o cachorro ele mencionará que o memorial próximo ao centro tinha um cheiro estranho, semelhante ao Fish Works em Floresta Flutuante. A localização dos cães no cemitério é (X:530 Y:65)"
+      ],
+      "tips": [
+        "Você pode confrontar o mendigo depois de libertar o cachorro e pedir todo o seu ouro.",
+        "Ao ajudar o cachorro com a coleira, selecione \"Diga ao cachorro que o pagamento em ouro é habitual\". para que você possa tirar mais ouro do mendigo mais tarde, continue perguntando ao cachorro quem fez isso com ele. Ao confrontar o mendigo selecione a opção que você ficará com metade dos ganhos dele, ele lhe dará 20 gold, se você selecionar que deseja todos os ganhos dele ele lhe dará apenas 5 gold. Depois disso selecione um personagem com alto roubo e faça a opção onde você deixa cair um centavo para roubar de suas meias onde ele guarda seu ouro. Você receberá mais 19 ouro com isso e perderá o centavo que deixar cair."
+      ]
+    },
+    "counting-your-chickens": {
+      "summary": "Contar suas galinhas é uma missão em Divinity: Original Sin 2.",
+      "objectives": [
+        "Encontre uma ninhada de galinhas que perderam seus ovos.",
+        "Encontre os ovos de galinha.",
+        "Devolva o ovo sobrevivente às galinhas.",
+        "Verifique mais tarde a condição do ovo sobrevivente.",
+        "Encontre e fale com seu pai."
+      ],
+      "steps": [
+        "No início de Costa do Ceifador, pouco antes de entrar em Floresta Flutuante, você encontrará algumas galinhas em uma fazenda. Se você tiver o talento Amigo dos Animais, descobrirá que seus ovos foram roubados. Big Marge, a líder dessas galinhas, irá encarregar você de encontrar esses ovos roubados.",
+        "Viaje para o local marcado em seu mapa ao norte das galinhas e derrote o Criaturas do Vazio lá. Infelizmente, você descobrirá que todos os ovos foram contaminados e só resta um ovo sobrevivente. Pegue-o e leve-o de volta para Big Marge.",
+        "Segredo: Se você comer o ovo agora e reportar para Big Marge, a missão será encerrada com a mesma recompensa de experiência e alguns diálogos engraçados. Você não receberá o saque.",
+        "Depois de reportar a Big Marge com o ovo, ela irá recompensá-lo com a localização de um tesouro escondido atrás do galinheiro. Desenterre-o e continue suas viagens.",
+        "Antes de revisitar as galinhas, mais tarde, progrida primeiro na missão Despertar Poderoso para adquirir a habilidade Visão Espiritual, que é necessária para progredir nesta missão.",
+        "Revisite as galinhas mais tarde e você descobrirá que um filhote Voidling chamado Peeper eclodiu do ovo e matou todas as galinhas. Se você falar com ele, ele o seguirá pensando que você é a mãe dele.",
+        "Bug sério: Houve muitos relatos de que, uma vez que o Peeper esteja seguindo você, ele pode ficar permanentemente preso em alguns locais (por exemplo, Salão dos Ecos, áreas subterrâneas, certos edifícios, etc.). Recomenda-se terminar esta missão rapidamente aqui e agora para evitar esse problema. Simplesmente salvar rapidamente e recarregar imediatamente fará com que o Peeper apareça ao seu lado.",
+        "Enquanto estiver aqui, use Visão Espiritual para encontrar o Espírito de Big Marge, que lhe dirá para trazer Peeper para seu pai. Viaje para o local agora marcado em seu mapa (diretamente ao norte de onde você está, chamado \"Magic Rooster\") para encontrar o pai de Peeper, Magicockerel.",
+        "Aviso: Se Peeper morrer a qualquer momento antes de você chegar ao Magicockerel (por exemplo, em batalha), a missão será encerrada e você perderá a recompensa da missão.",
+        "Depois de alcançá-lo, faça com que um personagem com o talento Amigo dos Animais fale com Magicockerel, e ele lhe dirá para matar Peeper porque ele vê olhos contaminados pelo Void. Você pode escolher matá-lo ou deixá-lo viver. Nota: Se você não usar Amigo dos Animais para falar com ele, a missão será a Opção 2 como padrão.",
+        "Se você decidir matar Peeper, você será recompensado com uma escolha de itens de baixo custo, bem como um baú que irá aparecer, contendo um item lendário e um épico que se adapta ao seu nível. O cadáver de Peeper também carregará um Essência Orb.",
+        "Se você decidir não matar Peeper, ele se transformará em um Criaturas do Vazio Hatchling e convocará dezenas de outros filhotes para lutar contra você. Você não receberá a recompensa da missão e o baú não aparecerá, mas você pode saquear os cadáveres para obter mais de um Essência Orb.",
+        "Escolher qualquer uma das opções encerrará a missão e você receberá experiência independentemente de como a missão termina. Pelo que parece, matar Peeper rende mais recompensa do que deixá-lo viver. Mas matá-lo e às galinhas contaminadas pelo vazio que ele invoca quando se transforma dá a você cerca de 5 Orbes de Essência."
+      ],
+      "tips": []
+    },
+    "they-shall-not-pass": {
+      "summary": "Não Passarão é uma missão em Divinity: Original Sin 2. Uma breve descrição vai aqui.",
+      "objectives": [
+        "Alcance Mari e derrote os Criaturas do Vazio que cercam sua casa."
+      ],
+      "steps": [
+        "Em Costa do Ceifador, fale com o garoto chamado Barin na beira de uma ponte elevada, ou faça contato com Mari, a Bridgekeeper para iniciar esta missão.",
+        "Viaje para a casa do Bridgekeeper (através do forte do Paladino e do cemitério de Jardim de Pedra, alternativamente teletransporte-se sobre a lacuna) e derrote o Criaturas do Vazio lá. Você pode precisar de ferramentas lockpicks para abrir o portão Jardim de Pedra,",
+        "Mari lhe dará alguma recompensa se ela sobreviver. Você também pode encontrar uma Mari's Hatch Key na casa dela.",
+        "Após o término da missão, Mari e Barin podem ser encontrados no Mestre's Barracks em Floresta Flutuante."
+      ],
+      "tips": [
+        "Um personagem com o traço Far Out Man pode teletransportar seus companheiros para trás da ponte. A batalha acontecerá, mas seu personagem teletransportado pode usar instantaneamente a alça da ponte durante a primeira rodada, permitindo que o resto do grupo se junte à luta e ao mesmo tempo dando um aumento de XP para completar o subobjetivo da missão.",
+        "Um personagem pode chegar à casa escalando o mirante próximo ao galinheiro e usando uma lacuna mais próxima, como o teletransporte, para chegar a um caminho que leva à casa do guardião da ponte.",
+        "Após o término da missão, Mari promete contar a seu primo Mestre Reimond sobre como salvá-la. Isso, entretanto, não torna a atitude dele em relação a você melhor."
+      ]
+    },
+    "shadow-over-driftwood": {
+      "summary": "Sombra Sobre Floresta Flutuante é uma missão em Divinity: Original Sin 2 . Uma breve descrição vai aqui.",
+      "objectives": [
+        "Descubra o que Mordus está fazendo e informe Lohar."
+      ],
+      "steps": [
+        "Lohar, um chefe de gangue no Taverna subterranea, pede para você revistar a casa de Mordus. A casa dele fica a oeste da taverna. Diga ao anão que está dormindo lá que você foi enviado por Lohar e ela deixará você abrir a escotilha abaixo dela. Se você tentar convencê-la com qualquer outra forma de diálogo, ela simplesmente o rejeitará.",
+        "No porão da casa de Mordus, você notará dois anões presos na outra sala. Há uma alça secreta localizada na coluna ao lado da escada. Caminhe perto das escadas e você o encontrará. Depois de ativá-lo e abrir a porta de pedra, os dois anões presos irão embora e permitirão que você vasculhe esta área.",
+        "Se você caminhar até a extremidade inferior desta sala, a porta de pedra se fechará novamente e você não poderá abri-la até ler as instruções sobre como fazê-lo. Você precisará então mover algumas caixas para encontrar uma fileira de livros escondidos atrás do baú. Dentro da fileira de livros (além de alguns itens) você encontrará:",
+        "A instrução para abrir a porta, que revelará que existe um botão atrás do santuário; isso abrirá uma nova opção de diálogo para você, permitindo que você escape da sala. (Há outra missão aqui também: veja Um Gostinho de Liberdade para mais detalhes)",
+        "Uma nota instruindo Mordus a assassinar Lohar. Depois de reportar a Lohar com a nota, ele vai querer que você mate Mordus, que está localizado na Caverna dos Naufragios.",
+        "Caminho para a Caverna dos Naufragios",
+        "A Caverna dos Naufragios fica no lado oeste do mapa, perto da ponte onde o troll está.",
+        "Ao longo do caminho entre Floresta Flutuante e Caverna dos Naufragios, você será emboscado por anões possuídos pelo menos duas vezes. Na primeira vez, o feitiço sob o qual estão pode ser eliminado com Mystic. Alternativamente, você pode simplesmente passar furtivamente (feitiços de furtividade e/ou invisibilidade) por todos os anões possuídos que encontrar no caminho para a caverna ou na caverna, se quiser salvar suas vidas. (Eles serão curados após limpar a caverna, mesmo que não haja XP ou recompensa extra por isso.)",
+        "Você pode usar a Visão Espiritual para falar com anões possuídos que você matou (após a luta) e eles parecerão confusos. Eventualmente você encontrará um acampamento com anões mortos em terreno elevado, e clicando em uma caverna próxima você poderá falar com Warron, um associado de Lohar, que estava escondido lá com uma anã enquanto os Criaturas do Vazio matavam seus parceiros. Passando no teste de fala, você pode convencê-los a ajudá-lo a chegar à \"enseada\" deles.",
+        "Antes de entrar na entrada principal da caverna dos destruidores, ocorrerá um evento programado com um Criaturas do Vazio falante. Se você atacá-lo rápido o suficiente, você poderá atraí-lo para a batalha, caso contrário ele irá embora.",
+        "Caverna do Destruidor",
+        "Dentro da Caverna dos Naufragios, você encontrará um sobrevivente, mas parece não haver maneira de explorar mais. Lance Visão Espiritual e você verá muitos fantasmas nesta área; converse com eles para saber o que aconteceu aqui. Porém, quando você investigar o fim da caverna, quatro asas da tempestade Criaturas do Vazio aparecerão, atacarão e sequestrarão você. Você e os membros de sua equipe serão separados e levados para a área inferior, as profundezas da caverna. O objetivo nesta seção da masmorra é reunir os membros do seu grupo novamente e então explorar esta área.",
+        "Nota: Se você matou o Criaturas do Vazio antes de ser sequestrado, apenas teletransporte-se para a área inferior (rota alternativa) ou (com inteligência suficiente) cave um buraco para descer.",
+        "Rotas alternativas:",
+        "Você pode caminhar pelas pontes dos trolls e usar o feitiço de teletransporte para mover um membro do grupo para a praia perto do ponto de passagem e entrar na caverna por trás para evitar que o grupo se divida.",
+        "Alternativamente, use a entrada perto do waypoint Caverna dos Naufragios - Cove para entrar na área. Ou esgueire-se pela caverna no extremo norte e use o teletransporte para chegar a Mordus sem travar nenhuma outra batalha. Esses atalhos levarão a uma luta imediata com Mordus sem ser capaz de limpar a masmorra normalmente.",
+        "Rota principal (com membros do partido separados):",
+        "Um dos membros da sua equipe (o personagem principal) ficará trancado em um local sem inimigos; explore os arredores e você encontrará algumas cartas sobre a missão Sombra Sobre Floresta Flutuante e The Law of the Order. Se você falar com o anão na frente do estranho dispositivo, você também poderá avançar na missão pessoal por Ifan Ben-Mezd. A porta para outras áreas está trancada; você terá que arrombar a porta para chegar até outros companheiros (ou encontrar o buraco do túnel se não conseguir arrombar as fechaduras).",
+        "Se o seu personagem não conseguir abrir a fechadura, encontre outro companheiro que comece em um quarto. A chave da câmara privada está nesta área. No entanto, este personagem precisa derrotar vários anões e voidlings possuídos para obter a chave. (Se quiser sair desta área agora, tente encontrar o buraco escondido que o transportará até a entrada da caverna. É necessária uma pá ou lagarto para cavar o buraco).",
+        "Você pode usar as pirâmides do teletransportador para reunir o grupo mais rapidamente. Se você tiver dificuldade em conseguir as chaves quando seu grupo estiver separado na caverna, lembre-se de que você pode destruir portas atacando-as. A maioria das portas da caverna tem saúde relativamente baixa e cairá após alguns ataques.",
+        "O terceiro membro está preso em uma caverna cheia de voidlings. A menos que esse personagem seja incrivelmente bom em combate, use seus outros personagens ou uma pirâmide de teletransporte para salvá-lo. (Através de uma caverna na mesma área você encontra a chave)",
+        "Se os ovos grandes eclodirem, o Criaturas do Vazio que sai deles não concederá EXP, mas sim saques, então este lugar é ótimo para estocar essências de fogo maiores e bastante dinheiro.",
+        "Nas profundezas da Caverna dos Naufragios, você pode encontrar algumas cartas e um manifesto do navio, mencionando que um dispositivo de entrega do Deathfog foi roubado.",
+        "Depois de reunir todos os companheiros, você pode prosseguir para a próxima área através de uma escada em um naufrágio. Você encontrará Mordus nesta área, ele irá atacá-lo com seus capangas possuídos.",
+        "Batalha com Mordus:",
+        "Matar Mordus encerrará a luta, mas você perderá EXP dos outros anões que se juntaram a ele nesta batalha, eles morrerão sem que você obtenha EXP.",
+        "Se Mordus conseguir se transformar para uma forma mais forte durante a luta, ele não valerá mais EXP.",
+        "Depois de derrubá-lo, a batalha termina. Você pode decidir deixá-lo viver ou não.",
+        "Além disso, se você matar Mordus antes de passar por toda a caverna, os anões possuídos com os quais você terá que lutar serão amigáveis ​​(e você perderá EXP).",
+        "Mordus pode lhe ensinar a fonte do Despertar Poderoso. Se você quiser mais Essência, coma o coração Criaturas do Vazio que ele lhe oferecerá. Se você forçá-lo a dizer exatamente de quem ele tem medo (quem é seu mestre?), ele será despedaçado. Você pode comer o coração e matá-lo depois.",
+        "Relate suas descobertas para Lohar:",
+        "Ele lhe dará uma chave como recompensa. (para um baú no segundo andar do quartel do magíster)",
+        "Se você tiver o amuleto de Mordus em seu inventário, Lohar pegará o amuleto e lhe dará o Martelo de Essência de Duas Mãos de Lohar.",
+        "Matar Mordus encerrará a luta, mas você perderá EXP dos outros anões. Além disso, se você matar Mordus antes de passar por toda a caverna, os anões possuídos com os quais você terá que lutar serão amigáveis ​​(e você perderá EXP).",
+        "Se você levar o amuleto de Mordus para Lohar, depois a carta real para os magísteres, e depois retornar para Lohar novamente, ele revelará que sabe que você o traiu, mas ele está em dívida com você, então não começará uma briga. Neste caso, você pode matá-lo para a missão do Mestre sem que toda a taverna se volte contra você."
+      ],
+      "tips": []
+    },
+    "a-taste-of-freedom": {
+      "summary": "Um Gosto de Liberdade é uma Missão em Divinity: Original Sin 2.",
+      "objectives": [
+        "Encontre uma caveira ornamentada embutida na parede, que parece estar faltando um dos olhos.",
+        "Encontre um Olho Brilhante na Caverna do Demolidor matando Mordus e usando seu Amuleto para entrar na escotilha magicamente protegida.",
+        "(Opcional) Você pode pular a Caverna dos Naufragios e arrombar o Crânio Ornamentado com Ladrão 5. No entanto, Mordus pode falhar se você visitá-lo depois de matar o Lich.",
+        "Coloque a gema dentro do crânio para revelar uma passagem secreta que leva ao subsolo.",
+        "Resolva o quebra-cabeça no subsolo (veja Solução da placa de pressão)",
+        "Liberte o Lich.",
+        "Encontre-o novamente em Bosque do Claustros.",
+        "Deixe-o alimentá-lo ou matá-lo.",
+        "Conheça o Lich e veja-o recuperar seu Soul Jar."
+      ],
+      "steps": [
+        "Depois de falar com Lohar e iniciar a missão Sombra Sobre Floresta Flutuante, ele lhe dará permissão para entrar no porão de Mordus. Fale com a anã sentada na escotilha e diga a ela que Lohar enviou você. Ela se afastará e enviará você para baixo. Veja Sombra Sobre Floresta Flutuante para obter informações sobre os dois anões presos e aquela sala. Agora que você está embaixo da casa de Mordus, na seção norte desta sala, acima dos barris de cerveja, pode ser encontrada uma caveira ornamentada escondida na parede que leva a uma passagem secreta. Olhe para o seu minimapa, você notará um caminho que é visível no minimapa, mas não no mundo. Você pode precisar de 18 Raciocínio para identificá-lo se estiver tendo problemas para encontrá-lo. Não deve ser confundido com a estátua do Busto na sala dos dois anões.",
+        "O crânio pode ser arrombado com Thievery 5, que dá a conquista Infiltration! No entanto, é aconselhável ir para Caverna dos Naufragios e progredir Sombra Sobre Floresta Flutuante para a gema Glowing Eye matando Mordus para encontrar um Amuleto em seu cadáver que é então usado para desbloquear uma fechadura magicamente protegida na seção dos aposentos privados de Mordus perto da entrada do Navio Naufrágio. Dentro da escotilha atrás da fechadura protegida está um anão morto em um altar que tem uma Bolsa Aveludada que contém o Olho Brilhante. Esta é a joia necessária para abrir a passagem secreta sob a casa de Mordus em Floresta Flutuante. Dica: se você estiver tendo problemas para abrir a caveira ornamentada para a conquista, há uma anã chamada Dashing June que tentará roubar algum ouro perto do mercado em Floresta Flutuante. Se você não tinha Raciocínio suficiente para pegar seu esquema e contar a ela sobre seu verdadeiro amor, Butter, então você pode roubar as \"Luvas extravagantes\" dela na Taberna Subterrânea, que dão +2 em Roubo. Você também pode comprá-los dela. Papa Thrash na Black Bull Tavern também pode ter um peitoral com +1 de Roubo à venda.",
+        "Cuidado: Certifique-se de destravar a escotilha magicamente protegida dentro da Caverna dos Naufragios com o Amuleto de Mordus antes de retornar para Lohar. Ele tirará o amuleto de você e você terá que roubá-lo para recuperá-lo. Se você voltou para Lohar primeiro, precisará usar três de seus personagens para conversar e enfrentar algumas pessoas na sala. Para mim, Marla (a traidora de joelhos) ainda não me deixou roubar Lohar, então eu a matei na frente de todos e ninguém me atacou. Ela deu 4.000 XP e não está conectada a nenhuma missão que encontrei. Uma poção de invisibilidade também pode ajudar aqui.",
+        "Resolvendo o quebra-cabeça da placa de pressão",
+        "Depois de passar pelo crânio ornamentado, você encontrará uma porta trancada e um quebra-cabeça de placa de pressão. De frente para a porta, lance Visão Espiritual para ver o padrão correto. Uma série de símbolos aparecerá.",
+        "*Dica: um total de cinco pratos devem ser prensados, o que exigirá que você seja criativo com um item ou um dos vasos da sala.",
+        "(Para não estragar a diversão, a solução foi colocada no final desta página.)",
+        "Após ativar as placas corretas, a porta abrirá permanentemente.",
+        "Primeiro Encontro: Mas que interruptor é esse?",
+        "Cuidado: Se você explorar a sala antes de falar com o Lich, você terá uma grande chance de liberar acidentalmente os esqueletos escondidos nas urnas, o que reduz a recompensa e a tradição. Então, antes de explorar a sala, vá direto para o meio e fale com o Lich. Você aprenderá que Mordus o manteve aqui por muito tempo, drenando sua fonte. Isso também inicia uma conversa sobre a libertação do Lich.",
+        "Conforme você se aproxima do console de botões, ele irá avisá-lo sobre os esqueletos escondidos, \"urnas vão quebrar\" e \"os ossos vão... subir\". Pressionar o botão Amarelo desliga a iluminação dos braseiros. Pressionar o botão Verde libera o Lich, inicia imediatamente a luta e gera os esqueletos escondidos dentro das urnas. Você também pode pressioná-lo durante a batalha se tiver pressionado o botão vermelho primeiro. Pressionar o botão Vermelho inicia a luta sem liberar o Lich. Pressionar o botão roxo desbloqueia o baú à direita da mesa. O baú à esquerda pode ser desbloqueado posteriormente com a Chave Manchada de Ácido que também está na sala entre dois barris de água próximos à escadaria norte.",
+        "Depois de pressionar o botão Verde e formar uma equipe não convencional com o Lich, ele oferecerá a você um livro de habilidades de uma categoria de sua escolha. (Testei as escolhas 3 vezes e escolhi Huntsman duas vezes e peguei Marksman's Fang nas duas vezes, a escolha de Necromancia deu Shackles of Pain). Se você tentar pedir ao Lich para lhe ensinar sobre a Essência, ele fará beicinho e lhe dará um livro de habilidades aleatório.",
+        "Após a batalha ele se teletransportará para o console e o destruirá. Então, lentamente, teletransporte-se para fora, \"Eu... estarei... inteiro... de novo... com fome...\"",
+        "Se você começou a luta sem falar primeiro com o Lich, ele simplesmente irá embora após a luta sem lhe dar uma recompensa, e a missão não será atualizada. Se um dos mortos-vivos atacar acidentalmente o Lich durante a batalha, ele entrará na luta como se você não tivesse falado com ele.",
+        "Recompensas potenciais do Skillbook Necromancia - Algemas da Dor ou Infectar Geomancia - Empalar ou Remendar Caça de Metal - Presa do Atirador, Tiro Reativo ou Spray de Flecha Rogue - Ordem de Mordaça, Braços Adormecidos, Leque de Facas ou Guerreiro de Lâmina Corrompida - Enfurecer ou Redemoinho",
+        "(Outras respostas provavelmente darão um livro aleatório dentre os listados, mas continuamos recebendo Shackles of Pain. Tamanho de amostra reconhecidamente baixo para qualquer habilidade diferente daquela, então você pode obter algo diferente do que está listado.)",
+        "Segundo Encontro: Alimentar ou Não Alimentar?",
+        "De volta a Floresta Flutuante, se você ainda não lutou contra os guardas Mestre e seus Essência Hounds no portão oeste, você os descobrirá mortos com Poison por perto como evidência do início da matança do Lich.",
+        "Você encontrará o Lich novamente em Bosque do Claustros (na bandeira azul inferior mostrada no mapa abaixo de X:224 Y:192). Desta vez você o verá festejando com os restos mortais de anões inocentes, incapaz de saciar sua fome pela Essência e pelos nervos.",
+        "A próxima parte tem alguns resultados diferentes e pode ser um bom ponto de salvamento. Opção 1: Fale com ele. Existem duas opções aqui ao falar com ele: (A) Falar com ele com um personagem que tenha um Ponto de Essência. Ofereça a ele uma de suas Essencialistas para salvar uma vida inocente no futuro. Depois ele solicitará sua presença em um relicário próximo para recuperar seu Soul Jar. (B) Você pode falar e deixá-lo ir sem lhe dar um Ponto de Essência. Você o verá mais tarde no relicário se alimentando de uma criança que ele matou.",
+        "Opção 2: Atacá-lo. Em seu primeiro turno ele lançará Bonedance e transformará os três anões em mortos-vivos e os forçará a lutar com ele. Os anões mortos-vivos dão 7.500 XP para dois deles e, curiosamente, apenas 3.750 para o terceiro. Derrotar o Lich não dá XP porque ele não morre, mas é eliminado da luta para mais diálogo depois. Você pode poupá-lo ou matá-lo aqui, mas ganhará itens adicionais em um terceiro encontro se poupá-lo. Se você poupá-lo depois de atacá-lo, mais tarde você o encontrará se alimentando de uma criança, como na opção 1B acima.",
+        "Nota: Se o Lich saiu após o primeiro encontro porque você o ignorou, você não poderá oferecer sua própria Essência para ele se alimentar.",
+        "Neste ponto, as opções de diálogo disponíveis variarão com base nas suas ações até o momento, mas todas terminarão da mesma maneira. Você o encontrará novamente para um terceiro e último encontro, na entrada das ruínas, mostrada como uma bandeira azul no canto superior direito do mapa acima - X:260 Y:255.",
+        "Nota: Outra sugestão forte para salvar antes de falar com ele no relicário, pois você provavelmente estará interessado em lutar contra o Lich após a missão por itens extras e ele se teletransportará rapidamente se você não atacar logo.",
+        "Se você não sacrificou sua Essência ao Lich durante o segundo encontro na caravana, ele se alimentará de uma criança mencionada anteriormente e você terá que decidir entre deixá-lo continuar seu ritual para o Soul Jar ou parar com isso e matá-lo. A criança terá lockpicks e kits de desarmamento de armadilhas em seu cadáver.",
+        "Se você sacrificou sua Essência ao Lich, ele estará esperando no altar sem a criança morta e pedirá um pouco de seu sangue para completar o ritual (isso é seguro; ele só leva uma pequena porção de sua Vitalidade). Você terá que escolher um membro do grupo que não seja morto-vivo para dar seu sangue a ele.",
+        "Depois de permitir que ele continue, ele lançará seu encantamento usando o seu sangue ou o sangue da criança para revelar um esconderijo com seu nome verdadeiro. Então dirá \"Eu sou eu. Estou inteiro. Sou Xhaxh!\" Você receberá 4.175 XP e a missão será encerrada neste ponto. No entanto...",
+        "Se você atacá-lo logo após ele gerar o baú enquanto ele fala seu nome verdadeiro, ele gerará quatro Corações Parasitas para ajudá-lo desta vez. Para iniciar o combate aqui, você deve lançar um feitiço nele ou alguma outra ação de ataque hostil logo após ele gerar o cache – não haverá mais diálogo ou oportunidade de atacá-lo, porque ele se teletransporta após a cena. Matá-lo é a maior prioridade nesta batalha, já que os Corações Parasitas causam danos relativamente baixos em comparação com ele. Desta vez, você vai matá-lo de vez \"xxxhhhnnNNOOO! Eu estava tão PERTO...!\" e obtenha 14.975 XP por matá-lo e 3.750 adicionais por Coração Parasita. Você também receberá o cajado exclusivo do Necromante chamado \"Cajado da Decadência Parasitária de Xhaxh\", bem como seu Filactério e outras bugigangas poderosas para seus problemas.",
+        "Resultado / estratégia adicional: Se você atacá-lo antes que ele pegue seu Soul Jar, o combate começa com ele amaldiçoando você, mas o Soul Jar de 5 HP pode ser destruído com qualquer ataque ou habilidade de um personagem secundário enquanto ele ainda fala. Isso irá matá-lo instantaneamente.",
+        "Recurso divertido: Depois de ter seu filactério, você pode clicar com o botão direito e usá-lo. Isso o colocará no chão e iniciará uma caixa de diálogo. Você pode decidir Absorver a Essência de Xhaxh, que irá restaurar 1 Ponto de Essência ou esmagá-lo sob sua bota por nada. Interagir com ele de uma forma ou de outra não recompensa nenhum XP. Pesa 3 libras e é vendido por 120g. Basicamente, um ponto de origem de emergência.",
+        "Como prometido, a imagem do frustrante quebra-cabeça da placa de pressão!"
+      ],
+      "tips": []
+    },
+    "a-web-of-desire": {
+      "summary": "Uma Teia de Desejo é uma Missão em Divinity: Original Sin 2, Ato II.",
+      "objectives": [
+        "Fale com Dorotya e convença-a de que você é digno de receber o presente dela.",
+        "Faça com que o personagem que falou com ela a encontre em particular para um beijo.",
+        "Permita que ela te beije OU mate-a*.",
+        "Repita esta missão para todos os outros membros do grupo (desde que ela não seja morta) (opcional)."
+      ],
+      "steps": [
+        "Antes de iniciar esta missão, leia primeiro todo o passo a passo, pois ele também tem um custo potencial.",
+        "Depois de falar com Dorotya, The Decadent One, ela pedirá que você prove seu valor. Basta escolher uma das opções que comprovam o seu valor, como ser o Campeão da Arena em Fort Joy. É difícil falhar neste diálogo, a menos que você recuse explicitamente os avanços dela. Depois, ela pedirá que você escolha uma visão.",
+        "Cada visão lhe concederá uma “recompensa” diferente. Veja o gráfico mais abaixo para os efeitos de cada escolha.",
+        "Ela pedirá para encontrar seu personagem sozinho em uma área marcada em seu mapa como “Dorotya's Kissing Corner”. Separe o personagem que falou com ela do seu grupo e faça com que eles se encontrem com Dorotya a sós. Seus outros membros devem estar fora da vista de Dorotya para que o diálogo progrida. Fique tranquilo, o encontro é perfeitamente seguro, a menos que você decida explicitamente lutar contra ela.",
+        "Assim que você a conhecer, ela de repente se transformará em uma aranha gigante querendo “beijar” você. Você deve decidir se a deixa ou saca sua arma e luta.",
+        "Se você decidir deixá-la beijar você, seu personagem receberá um talento permanente chamado “Beijo da Aranha”, com um efeito baseado na sua escolha de visão. Aceitar o beijo também concederá ao personagem 6.000 XP (5.000 XP na Edição DE).",
+        "(Nota: Se você estiver usando um personagem morto-vivo (por exemplo, Fane), ela pedirá que você use a Máscara do Metamorfo para se transformar em outra forma antes que ela o beije.)",
+        "O talento Beijo da Aranha é permanente e não pode ser removido através do Espelho Mágico, e seu efeito varia de acordo com a escolha de visão que você escolheu. Escolha com sabedoria ou simplesmente escolha a Crisálida para o Ídolo do Renascimento (veja os detalhes do ídolo abaixo para saber por que é sem dúvida a melhor escolha).",
+        "Após o beijo, você ainda pode optar por atacá-la explicitamente ou simplesmente deixá-la ir, de qualquer forma, a missão será concluída para aquele personagem específico. Se você decidir deixá-la viver, ela retornará ao que fazia antes e os outros membros do grupo também poderão fazer a missão por conta própria. A EXP obtida pela conclusão só é concedida para aquele personagem específico, então você precisará repetir a missão várias vezes para ganhá-la para todos os personagens.",
+        "Se você decidir lutar e matá-la com sucesso, todos os membros do seu grupo receberão 4.000 EXP cada, e saquear seu cadáver renderá um “Ashen Idol of Rebirth”, duas adagas exclusivas e uma chave. Embora você a encontre com um único personagem, os outros membros do grupo também podem se juntar à luta após ela ser iniciada. Observe que completar o encontro dessa maneira evitará que os companheiros recebam seu próprio beijo e recompensa."
+      ],
+      "tips": [
+        "Se você contratar um mercenário no Dama Vingadora, não poderá mais usá-lo para completar a missão. A caixa de diálogo parece concluída, mas não há opção de olhar para o anel dela.",
+        "Além do Ídolo do Renascimento, a recompensa de Força ou Inteligência pode ser uma escolha razoável se a Vitalidade não for tão crucial para o seu personagem. Se não tiver certeza, não é necessário completar a missão neste momento. Se você já iniciou a missão, simplesmente evite encontrá-la e ela reiniciará a missão após um pouco de espera.",
+        "Depois de completar a missão até quatro vezes, você também pode matá-la para ganhar experiência bônus e itens.",
+        "A chave encontrada em seu cadáver abre um baú dentro de seu quarto.",
+        "Você pode roubar um Ashen Idol of Rebirth dela a qualquer momento fora da missão. Se você roubar o Ashen Idol of Rebirth primeiro e depois escolher a opção de visão 'Transparent Chrysalis', você ainda receberá um como recompensa, dando-lhe um ídolo extra.",
+        "Você pode conseguir um ídolo para cada personagem, para isso basta avançar e selecionar a escolha que lhe dá o ídolo e aceitar o acordo por um beijo. mas na verdade não vá receber o dito beijo. espere até ela voltar. então converse com os outros personagens um por um fazendo isso até que todos tenham um ídolo e um beijo alinhados. então simplesmente fale com ela novamente e ela mencionará que você nunca apareceu e você pode dizer a ela que deseja outra chance, faça isso com todos os personagens e todos terão um ídolo. Isso ainda exigirá que cada personagem receba o beijo.",
+        "Edição Definitiva - Para obter o ídolo e/ou todos os bônus de estatísticas do mesmo personagem, simplesmente: 1. Avance no diálogo até logo após escolher uma recompensa. 2. Faça com que outro personagem os teletransporte. 3. Antes que Dorotya chegue até o personagem, viaje rapidamente para longe. 4. Dorotya caminhará até onde o personagem estava e depois voltará para seu lugar. Ela pode procurar o teletransportador, então afaste esse personagem. 5. Volte com o personagem original e repita com uma opção diferente. 6. Depois de escolher todas as opções desejadas, complete a missão e receba o beijo da aranha. Você terá várias cópias do talento Spider's Kiss. Cada um dirá -2 à constituição, mas só será subtraído uma vez. 7. Repita o processo com quantos caracteres desejar. Um ídolo adicional do renascimento também pode ser roubado a cada vez, se desejado."
+      ]
+    },
+    "aggressive-takeover": {
+      "summary": "\"A aquisição agressiva é uma missão em Divinity: Original Sin 2\" . Uma breve descrição vai aqui.",
+      "objectives": [
+        "Siga o rastro de sangue.",
+        "Encontre o cadáver do mestre de Garvan.",
+        "Cave.",
+        "Fale com o espírito de Liam.",
+        "Execute Garvan.",
+        "Traga a cabeça de Garvan para o espírito de Liam."
+      ],
+      "steps": [
+        "Um rastro de sangue pode ser encontrado a oeste e ao norte de Floresta Flutuante, logo ao sul da ponte troll mais a oeste, que é protegida por Grog, o Troll. (local marcado na missão Red Ink in the Ledger)",
+        "Seguir a trilha um pouco para o leste até uma área aproximadamente abaixo da ponte leva aos suprimentos de Garvan. Um mestre das feras tocado pelo vazio e seus animais de estimação irão emboscar você.",
+        "Usando Raciocínio você pode descobrir uma cova rasa com um membro para um elfo comer. Lance Visão Espiritual neste local e o fantasma do Trader Liam aparece (X:190 Y: 168). Fale com ele para descobrir a verdade sobre sua morte e concorde em vingá-lo. Você DEVE falar com ele e concordar em matar Garvan para progredir adequadamente nesta missão. Caso contrário, Garvan não lhe dará nenhuma opção de diálogo que possa levar a um confronto com ele.",
+        "Encontre Garvan na taverna acima do solo em Floresta Flutuante, sentado a uma mesa. A única maneira de matá-lo sem fazer com que toda a cidade se torne hostil é envenená-lo com Tainted Stew. Saia pela porta perto de Garvan e caminhe em direção aos fundos da taverna até as dependências externas e fale com a mulher doente lá dentro. Ela vai sugerir que você pode criar Ensopado Maculado a partir de um Ensopado de Carne e qualquer peixe contaminado pelo Vazio. Você pode comprar peixes contaminados pelo vazio por um preço baixo no comerciante da peixaria na Praça Floresta Flutuante.",
+        "Falar com Garvan com o ensopado em seu inventário lhe dará a opção de alimentá-lo com o Ensopado Tainted. Garvan então se mudará para o outro banheiro externo atrás da taverna, próximo ao banheiro externo da mulher. Fale com ele pela porta e ele sairá. Confronte-o sobre o assassinato do comerciante Liam e ele irá atacá-lo sem tornar ninguém hostil.",
+        "Saquear seu cadáver lhe dará a cabeça de Garvan. Entregue-o a Liam e ele marcará o tesouro que Garvan não conseguiu encontrar como recompensa.",
+        "Recompensas:",
+        "2.000 EXP por matar Garvan.",
+        "Se você devolver a cabeça de Garvan intacta ao Trader Liam, ele lhe fornecerá 6.950 de experiência e a localização de seu tesouro.",
+        "Se você comer a cabeça decepada de Garvan saqueada de seu cadáver, seu personagem ganhará uma habilidade de troca permanente +1 (por meio do talento \"Segredos Comerciais\"). Você pode usar a Máscara do Metamorfo para transformar qualquer personagem em um elfo para comer a cabeça. Ele ou ela manterá o talento mesmo depois de voltar atrás. Volte para o Trader Liam depois de comer a cabeça para ganhar 5575 experiência. Você ainda pode reivindicar o tesouro do Trader Liam encontrando-o com Raciocínio. (X:145 Y:235)"
+      ],
+      "tips": [
+        "Você pode iniciar um bate-papo com Garvan e teletransportar SEU char para dentro da cozinha. Ele irá segui-lo até lá, simplesmente feche a porta e mate-o. Nenhuma conquista desta forma. Alternativamente, você pode enganá-lo roubando algo dele, esperando que ele perceba que foi roubado, e então correr para fora da taverna. Garvan irá segui-lo, embora não o suficiente para não irritar os guardas; no entanto, ele estará fora de vista, então você pode teletransportá-lo pelo resto do caminho até a ponte, onde é seguro.",
+        "Compre um Ensopado de Carne de Lovrik ou pegue um na cozinha da Taverna e faça-o junto com um Peixe Maculado do Vazio e dê a Garvan o Ensopado Maculado. O ensopado normal não é necessário, o ensopado contaminado pode ser dado primeiro para avançar no progresso.",
+        "O tesouro de Liam pode ser descoberto normalmente sem a necessidade de fazer a missão.",
+        "O tesouro de Liam geralmente contém pelo menos 1.000 ouro e um item lendário.",
+        "A localização do comerciante morto é X:190 Y:168. Você deverá ver uma mancha de sangue.",
+        "O tesouro está localizado em X:145 Y:235, a sudoeste do waypoint Bosque do Claustro.",
+        "É possível obter +1 ponto em Bartering sem sacrificar a experiência. Depois de matar Garvan, volte para Liam com a cabeça e inicie uma conversa usando um membro do grupo para quem você não pretende dar ponto extra. Avance na conversa até que você tenha a opção de entregar a cabeça para Liam e então PARAR. Troque para o membro do grupo com quem deseja obter o ponto extra e, usando a Máscara do Metamorfo, transforme-se em um elfo e consuma a cabeça. Volte à conversa com Liam, entregue a cabeça e encerre a conversa."
+      ]
+    },
+    "burying-the-past": {
+      "summary": "Enterrar o Passado é uma Missão em Divinity: Original Sin 2. Encontramos Gareth em uma fazenda abandonada, pairando sobre o corpo inconsciente de um Magíster Branco. Devíamos descobrir o que está acontecendo.",
+      "objectives": [
+        "Lide com os Monges Silenciosos ou",
+        "Lidar com o Magíster Branco Jonathan"
+      ],
+      "steps": [
+        "Esta missão ramificada pode ser iniciada ao norte do ponto de referência Floresta Flutuante - Field (X380 Y274) dentro de uma casa em chamas (com alguns monges mortos e silenciosos por perto), ou mais tarde em frente a uma casa de fazenda em Paradise Downs (para a primeira opção de ramificação da missão, você deve encontrar Gareth na casa em chamas antes de visitar Paradise Downs; caso contrário, você descerá automaticamente para a segunda opção de ramificação).",
+        "Se você começar a missão dentro da casa em chamas, encontrará o Magíster Branco Jonathan nocauteado por Gareth. Ele explicará como conheceu o Mestre anteriormente e opta por concluir a ação. Neste ponto, a missão se divide em convencer Gareth a poupar Jonathan ou matá-lo ali mesmo:",
+        "1. Matar Jonathan: Se você decidir matar Jonathan na casa em chamas, Gareth hesitará e você poderá optar por matar Jonathan sozinho. Nesse caso, você precisará realizar um teste de persuasão (ou mencionar \"..o tempo da timidez acabou..\" e \"homem de ação que conheci no pântano\" para contornar o teste) para convencer Gareth a permanecer em seu grupo para atos posteriores. A missão está 'tecnicamente concluída' neste ponto. Você receberá EXP pelos seus problemas, além de alguns itens aleatórios no corpo de Jonathan. Em Paradise Downs, uma nova missão paralela aparecerá que envolve a remoção de alguns animais Criaturas do Vazio da casa da fazenda, a mando dos pais de Gareth (que estão escondidos atrás de uma carroça). Fazer esta missão paralela irá recompensá-lo com um anel exclusivo conhecido como Anel de Hannag (ou você pode simplesmente roubar a recompensa, que está contida em um kit de suprimentos).",
+        "2. Jonathan Lives: Se você iniciou a missão em Paradise Downs ou poupou Jonathan na casa em chamas, agora você encontrará Gareth do lado de fora de uma casa de fazenda enterrando os corpos de seus pais. Ele vai querer que você mate alguns monges silenciosos por vingança. Esses monges estão dentro da casa da fazenda e você precisará persuadir os Paladinos que guardam a frente a deixá-lo entrar. Por outro lado, se você não puder ou não quiser, você pode ir para a direita da casa da fazenda e se teletransportar para dentro através do buraco no telhado. Para fazer Gareth parar de cavar, você terá que abrir a porta. Então, ou bloqueie-o ou destrua-o.",
+        "Uma vez lá dentro, fale com Gareth e ele pedirá que você o ajude a encontrar provas da participação de Jonathan. Você pode usar a Visão Espiritual dentro de casa para falar com os pais de Gareth ou pode encontrar as Luvas de Jonathan perto de uma árvore do lado de fora da casa da fazenda. Após um breve diálogo, você terá a decisão de persuadir Gareth (teste de Inteligência ou Memória, 30 em estatísticas com 0 persuasões falhará) a perdoar/poupar a vida de Jonathan ou matá-lo. Independentemente do resultado, você ainda pode atacar e matar Jonathan mais tarde, o que pode perturbar Gareth e levá-lo a sair, desde que você conte a ele. Jonathan está localizado em Pocos Negros e está envolvido em outra missão. Assim que Gareth deixar a casa da fazenda para Dama Vingadora, sinta-se à vontade para desenterrar os corpos para obter algum saque extra e uma adaga exclusiva conhecida como Orgulho de Pryce. Haverá também um kit de suprimentos escondido próximo ao vagão que contém o referido anel.",
+        "Falhar no teste significa que Gareth tomará sua própria decisão (misericórdia) e então prosseguirá para Paradise Dawns após mover Jonatha n. Ao convencê-lo de misericórdia, você pode escolher a opção mais baixa (\"...não o salvei no pântano para ele...\") para contornar o teste.",
+        "Depois que seu registro for atualizado com \"Nós convencemos Gareth de que...\" (muda dependendo do que você fez), você poderá prosseguir com segurança na missão."
+      ],
+      "tips": [
+        "Se você matar o Magíster Branco Jonathan para Gareth quando ele estiver sobre seu corpo inconsciente e convencê-lo a relaxar no navio, seus pais não morrerão e estarão na fazenda da família. Jonathan é então substituído pelo Mestre Branco Kari nos Pocos Negros interrogando Gwydian Rince. Aviso! Se você for para Paradise Downs antes de ir para a casa ao norte de Floresta Flutuante, ou perto dela, como o Cemitério Jardim de Pedra, você será automaticamente enviado para o segundo ramo desta missão! Portanto, certifique-se de ir primeiro ao norte de Floresta Flutuante para obter o primeiro ramo desta missão!",
+        "Jonathan deixará itens de acordo com seu nível, independentemente de você matá-lo ou não no prédio em chamas ou nos Pocos Negros. Assim, matá-lo na casa em chamas lhe renderá equipamentos de alto nível logo no início do ato 2.",
+        "Do lado de fora da casa com Gareth e Jonathan, ao lado da pilha de lenha sob o dossel, você pode descobrir um monte, com um amuleto da sorte alto o suficiente, contendo um saco de saque.",
+        "Para a conquista \"Iniquity Forgiven\" você deve ter 4 Persuasion e dizer a Gareth para parar com sua arma, então olhe em seus olhos. Esta conquista é concedida a todos os jogadores e você não pode obtê-la na mesma jogada da conquista \"Furious Rebuke\", mas pode recarregar para obter os dois. Se fizer isso, você também poderá matar Jonathan mais tarde, sem quaisquer repercussões.",
+        "Para a conquista \"Furious Rebuke\" você deve encorajar Gareth a terminar o feito, dizer a ele que o tempo da timidez passou e matar Jonathan você mesmo, então dizer a ele que você fez o que tinha que ser feito e falhou no teste de persuasão. Esta conquista é concedida apenas à pessoa que fala com Gareth.",
+        "Para a conquista \"Furious Rebuke\", você pode precisar concordar em matar Jonathan e trazer provas antes de receber a conquista. Uma opção é concordar com o assassinato e então roubar o anel dele. Você pode teletransportar o guarda que o observa de longe enquanto Jonathan executa o buscador e então fazer um batedor de carteiras rápido.",
+        "Para o Pride of Pryce, observe que ele só aparecerá no segundo ramo. Ele não aparece no primeiro ramo, por algum motivo.",
+        "É possível 'salvar' os pais de Gareth sem matar Jonathan na casa em chamas. Fui até a casa em chamas e a encontrei vazia. Mais tarde, eu me teletransportei do cemitério para os Black Pits (para a casa em chamas com os magísteres do lado de fora) e limpei a área, incluindo matar Jonathan, antes de rastrear 'de trás para frente' em direção aos pais de Gareth. Estava cheio de vazios - matá-los e depois conversar com os pais de Gareth atrás da carroça dava o anel de Hannag como recompensa da missão."
+      ]
+    },
+    "drowning-her-sorrows": {
+      "summary": "Afogar suas tristezas é uma missão em Divinity: Original Sin 2. Uma breve descrição vai aqui.",
+      "objectives": [
+        "Fale com o Capitão Ablewether",
+        "Impeça o fantasma de assombrá-la",
+        "Fale com ela para completar a missão",
+        "Obtenha a localização da bússola dela",
+        "Recupere a bússola do naufrágio"
+      ],
+      "steps": [
+        "No segundo andar da Floresta Flutuante Tavern você encontra a Capitã Ablewether, ela pede para você parar o sino que a atormenta. (1000 exp)",
+        "Lance a habilidade Visão Espiritual em sua câmara e você verá que é o fantasma do primeiro imediato torturando-a. Agora, para detê-lo e acabar com o tormento de Ablewether, faça um dos seguintes:",
+        "Convença o fantasma a sair. (6950 experiência)",
+        "Use a opção única com Beast para convencê-lo.",
+        "Use o vampiro fonte nele.",
+        "Use uma varinha de purga nele",
+        "Depois de fazer isso e o fantasma sair, fale com Ableweather novamente. Ablewether lhe dará uma recompensa de missão. E se você perguntar a ela sobre a bússola, ela marcará a localização da bússola no mapa. Ao viajar para lá, você precisa teletransportar um de seus companheiros para abrir a escotilha. Dentro da carga você encontrará a bússola, mas ela está cercada por uma névoa mortal, você precisa de um personagem morto-vivo para recuperá-la ou usando o feitiço Teletransporte."
+      ],
+      "tips": [
+        "Lance a habilidade Visão Espiritual em sua câmara.",
+        "Tenha cuidado ao tentar manter Sir Lora vivo, pois ele seguirá um líder morto-vivo até a névoa mortal.",
+        "Dentro de seu armário há um chapéu único que lança Ritual de Cura."
+      ]
+    },
+    "red-ink-in-the-ledger": {
+      "summary": "Tinta Vermelha no Livro-Mestre é uma missão em Divinity: Original Sin 2 . Uma breve descrição vai aqui.",
+      "objectives": [
+        "Recupere os suprimentos de Garvan."
+      ],
+      "steps": [
+        "Na Floresta Flutuante Taven, no primeiro andar, um homem chamado Garvan pede que você investigue seus suprimentos desaparecidos ao longo da rota comercial a oeste de Floresta Flutuante, logo a leste de uma ponte guardada por um troll.",
+        "Siga a trilha de sangue (que pode ser descoberta com Raciocínio suficiente) e você encontrará um Dwarven Beastmaster com seus animais de estimação Pasha e Tasha. Você pode relatar a Garven que os suprimentos foram destruídos ou devolver a caixa de madeira para ele, com ou sem conteúdo. Ou você pode investigar mais detalhadamente o local.",
+        "De uma cova rasa, você pode desenterrar alguns restos mortais, deixar um companheiro elfo comê-los e você aprenderá que o comerciante não foi morto por Criaturas do Vazio, mas por seus parceiros. Lance Visão Espiritual e o fantasma do comerciante aparece, você pode concordar em vingá-lo levando à missão Aggressive Takeover."
+      ],
+      "tips": [
+        "Garvan procura apenas a caixa de madeira, as recompensas são diferentes dependendo se o conteúdo permanece intacto.",
+        "É possível completar esta missão e ganhar o dobro de XP devolvendo PRIMEIRO a caixa de suprimentos (na mochila no chão) e ENTÃO matando Garvan e trazendo sua cabeça para o fantasma do anão.",
+        "NÃO arrombe a caixa para obter a melhor recompensa. Arrombar a caixa é o mesmo que roubar seu conteúdo, portanto Garvan não lhe dará uma recompensa melhor. 5575xp após a conclusão. Após a conclusão desta missão, se você decidir matá-lo durante a missão Aggressive Takeover, você pode pegar a caixa de seu corpo e abri-la."
+      ]
+    },
+    "the-advocate": {
+      "summary": "O Advogado é uma Missão em Divinity: Original Sin 2. Na Ilha Bloodmoon, um poderoso lagarto demoníaco lhe ensinará a fonte... por um preço. Você aceitará?",
+      "objectives": [
+        "Conheça o Advogado na Ilha Bloodmoon.",
+        "Pergunte o nome do Deus Desperto do Vazio (opcional).",
+        "Livre-se das forças do Anel Negro que cercaram a Árvore Ancestral próxima.",
+        "Aprenda a localização da Ilha Sem Nome com O Advogado."
+      ],
+      "steps": [
+        "UMA PALAVRA PARA OS SÁBIOS! Quando você falar com o Advogado pela primeira vez, não opte por matá-lo imediatamente! Esta missão permite que você conclua um encontro necessário para “Os Segredos da Ilha da Lua Sangrenta”, e se o Advogado morrer antes de esta missão ser concluída, ela nunca será encerrada.",
+        "Viaje para a ilha Bloodmoon (veja o link para saber como chegar lá). Quando você chegar lá, fale com o Advogado. Está localizado na parte oeste da ilha, perto da praia. Ele pedirá que você o ajude a eliminar as forças do Anel Negro que cercavam a Árvore Ancestral próxima. Pressioná-lo para revelar o nome do Criaturas do Vazio God King fará com que alguns Criaturas do Vazio apareçam e ataquem seu grupo, mas felizmente O Advogado e suas forças se juntarão à luta ao seu lado.",
+        "Nota: Enquanto o Criaturas do Vazio aparece, você pode usar o caos para matar o Advogado. Isso encerrará a missão sem recompensas.",
+        "Concorde em ajudar o Advogado e ele imediatamente sugerirá ensiná-lo a dominar a fonte. Isso adicionará 1 ponto ao máximo do seu ponto de origem. Se você já tiver no máximo 3 pontos de origem, ele lhe dará um livro de habilidades de origem aleatória.",
+        "Vá para a Árvore Ancestral ao norte e prepare-se para uma luta. Haverá 4 Black Ring Mestres, 2 dos quais invocarão um golem (num total de 2) para ajudá-los na luta. Esses golens Bone Smasher concedem 14450XP cada, mas se você matar seus invocadores primeiro, eles desaparecerão sem conceder nenhum XP. Haverá também um poderoso “Undead Black Ring Destroyer” de alto HP gerado no início da luta, mas matá-lo não concede XP.",
+        "Após o término da batalha, O Advogado aparecerá imediatamente e iniciará uma conversa com você, revelando a localização da Ilha Sem Nome como ele prometeu. A missão está efetivamente concluída neste ponto, embora você ainda possa optar por atacá-lo."
+      ],
+      "tips": []
+    },
+    "strange-cargo": {
+      "summary": "Uma Carga Estranha é uma missão em Divinity: Original Sin 2, Ato II.",
+      "objectives": [
+        "Escolte Higba com segurança para fora de Floresta Flutuante."
+      ],
+      "steps": [
+        "Depois de iniciar a missão Missing Mestres, Mestre Carver irá encarregar você de encontrar Higba, o principal suspeito dos Mestres desaparecidos. Você o encontrará escondido em um barril de peixe no canto de um depósito no extremo sudeste da pescaria. Higba irá sussurrar para você quando você se aproximar dele.",
+        "Se você falar com Higba, ele pedirá que você o ajude a escapar de Floresta Flutuante. Os Mestres estão em uma caçada humana por seu envolvimento com explosivos, principal motivo das suspeitas dirigidas a ele.",
+        "Se você decidir ajudá-lo a escapar, você precisará escoltá-lo para fora de Floresta Flutuante sem ser pego pelos Mestres. Você pode usar seu minimapa para rastrear onde os Mestres estão e usar a habilidade furtiva para escapar.",
+        "Um método fácil é levá-lo para o lado oeste do porto e usar a habilidade Teleporte para mandá-lo para o outro lado do rio. Depois de fazer isso, ele entrará novamente em seu barril. Fale com ele para obter um Pergaminho de Esporos de Ácido e algumas outras recompensas, uma das quais é uma Runa.",
+        "Outro método, se você tiver um grupo de 4 pessoas, é usar cada um de seus personagens para conversar com os mestres patrulhadores para prendê-los em posição, enquanto deixa 1 membro do grupo livre para conduzir Higba para um local seguro. Mestre Carver pode conversar no topo da escada, e Mestre Varland perto do caminho/estrada diretamente em frente à fábrica de peixes. Kannox também pode ser bloqueado por medida segura.",
+        "Assim que estiver seguro, ele lhe dirá que suspeita que o cozinheiro da taverna tenha algo a ver com os Mestres desaparecidos, e a missão será encerrada.",
+        "Alternativamente, a outra opção é entregá-lo a um Mestre. Isso resultará em você ter que lutar e matá-lo.",
+        "Nota: Na versão original, era possível terminar a missão instantaneamente, viajando para um Waypoint fora da cidade. Esta exploração foi removida na versão definitiva. Se você viajar por Waypoint ou por pirâmide de teletransporte, Higba permanecerá para trás.",
+        "Enquanto escolta Higba, cada vez que você encontrar magísteres, uma escolha estará disponível para você: entregá-lo ou defendê-lo. Se você decidir escoltá-lo para fora da cidade e atacar preventivamente os magísteres antes que esta caixa de diálogo apareça, assim que você for vitorioso, Higba imediatamente se tornará hostil, forçando você a recarregá-lo ou matá-lo. Isso pode ser evitado permitindo que cada grupo de magísteres se aproxime de você e tente prendê-lo ou expulsar todos os magísteres da cidade antes de escoltá-lo.",
+        "Você pode roubar os explosivos caseiros de Higba conversando com ele durante a escolta. Seu dano aumenta de acordo com o seu nível (cerca de 20x mais poderoso que uma bola de fogo) e pode matar chefes instantaneamente em atos posteriores.",
+        "Use outro personagem e conte ao Mestre Benson que está próximo sobre a bomba de Higba. (Esta opção de diálogo estará disponível depois que Higby ameaçar explodir a cidade). Concorde em atraí-lo e matá-lo fora de Floresta Flutuante por 3.000 EXP, independentemente de você continuar com isso ou não. Alternativamente, você pode apontar para onde Higba está escondido por 2.000 EXP.",
+        "Se você decidir ficar do lado dos Mestres quando Higba for encontrado, esteja preparado para matá-lo de uma só vez, caso contrário ele se suicidará usando seus Explosivos Caseiros e matará instantaneamente seu grupo. Curiosidade: se você tivesse roubado a bomba dele antes, ele irá te amaldiçoar.",
+        "Acompanhar Higa com segurança lhe renderá 6.000 EXP.",
+        "Você pode atacar o Barril onde Higby está após a missão ser concluída. Matá-lo lhe dará 2.000 EXP."
+      ],
+      "tips": []
+    },
+    "a-hunter-of-wicked-things": {
+      "summary": "Um Caçador de Coisas Perversas é uma Missão em Divinity: Original Sin 2. Em suas viagens, você conhece um caçador de demônios chamado Jahan que está tentando matar um poderoso demônio na Ilha Bloodmoon. Você vai ajudá-lo?",
+      "objectives": [
+        "Encontre Jahan e fale com ele.",
+        "Concorde em matar o Advogado.",
+        "Mate o Advogado e reporte a Jahan."
+      ],
+      "steps": [
+        "Em uma casa um pouco a leste de Bosque do Claustro, há um Caçador de Demônios chamado Jahan (ele é o mesmo Jahan do original Divinity: Original Sin). Aproxime-se dele para obter 14.975 XP de Exploração.",
+        "Jahan pedirá que você investigue a Ilha Bloodmoon e mate um poderoso demônio chamado \"The Advocate\". Se você tiver Lohse em sua equipe, você pode concordar em deixá-la falar com ele por +10 de atitude e ele concordará em ajudar Lohse em troca de matar o demônio. De qualquer forma, a missão irá progredir e você ganhará 7500XP.",
+        "É altamente recomendável fazer todas as três missões: “Os Segredos da Ilha da Lua Sangrenta”, “O Advogado” e “Os Esquecidos e os Amaldiçoados” em conjunto com esta, pois todas giram em torno do mesmo caminho. As recompensas serão listadas em suas respectivas páginas.",
+        "Há também um livro chamado \"Ornate Hymnal\" dentro da casa de Jahan, que é necessário para a missão \"The Forgotten and the Damned\". Ler como um estudioso lhe renderá 14.450XP, caso ainda não o tenha lido.",
+        "Viaje para a ilha Bloodmoon através do porto de Bosque do Claustro ou lançando Visão Espiritual na ponte quebrada próxima ao Floresta Flutuante Fields Waypoint. Você pode se teletransportar com segurança usando as pontes espirituais que aparecem. De qualquer forma, quando você chegar na Ilha Bloodmoon, fale com o Advogado no acampamento do demônio e concorde em fazer sua missão pessoal, já que ela rende muito XP e avança sua missão principal de qualquer maneira. Você também pode matar o Advogado ali mesmo, mas não é recomendado, já que você pode matá-lo depois de completar sua missão de qualquer maneira.",
+        "Depois de lidar com os mestres do Anel Negro que cercam a árvore, você pode matar o Advogado. Arp-kha, Chtylchia, Basatan e um cachorro irão ajudá-lo na luta (o outro cachorro ainda estará na praia - você também pode matá-lo por 7225XP), então certifique-se de roubar Basatan o máximo possível antes de atacar o Advogado. Killing The Advocate dá um mísero 7225XP, mas ele deixa um belo saque. Você também ganhará 7225XP por matar o cachorro e 28900XP cada por matar Basatan, o Wishmaster, Chtylchia, a Senhora da Agonia, Eyrhen of Havoc e Arp-kha, o Cavaleiro Elemental. Quando todos estiverem mortos, não se esqueça de saquear o \"Criaturas do Vazio Fish Exchange Scroll\" em Basatan, pois você precisará dele mais tarde no Ato IV para a missão \"Doctor's Orders\" em Arx. Você também pode limpar a área de quaisquer inimigos restantes para obter o máximo de XP e saque neste momento.",
+        "Depois de matar o Advogado, já que você precisará aprender o nome do Arquidemônio de qualquer maneira mais tarde, quando reportar a Jahan, agora você pode simplesmente lançar Visão Espiritual e falar com o Espírito da Árvore Ancestral para saber o nome do Arquidemônio que Jahan procura. Porém, para falar com a árvore, você precisará aprender o nome da árvore, que pode ser encontrado lendo o livro chamado \"Diário do Arquivista\" nos Arquivos localizados na imagem abaixo (este Arquivo está na verdade associado à missão: \"Os Segredos da Ilha da Lua Sangrenta\"). Invoque o nome da Árvore e você ganhará 66200XP, além de aprender o nome do Arquidemônio, que é Adramahlihk, residente no próprio Doutor Daeva.",
+        "A imagem acima mostra a entrada do Arquivo. Você precisará de inteligência suficiente para localizar o monte e desenterrá-lo. Entrar nele renderá 50.575XP.",
+        "Informe a Jahan que o Advogado morreu e você ganhará 36100XP, e conforme o diálogo avança você ganhará outros 36100XP, totalizando 72.200XP. Neste ponto, se você seguiu o passo a passo e usou a Visão Espiritual para falar com o Espírito da Árvore para aprender o nome do demônio, você pode simplesmente revelar o nome a Jahan quando ele fizer outro pedido a você. Caso contrário, você terá que voltar para a Ilha Bloodmoon novamente. De qualquer forma, depois de revelar o nome do demônio a Jahan, você completará oficialmente a missão e obterá uma opção de saque de qualidade Lendária.",
+        "Se Lohse estiver com você, Jahan tentará curá-la como prometido, mas acabará falhando. No entanto, ele concordará em se juntar a você no Dama Vingadora e enfrentar o demônio mais tarde."
+      ],
+      "tips": []
+    },
+    "eithne-the-trader": {
+      "summary": "Eithne, o Comerciante, é uma missão em Divinity: Original Sin 2. Eithne é uma vendedora de mortos-vivos que possui livros de habilidades e itens de artesanato e montou um acampamento em Bosque do Claustro. Ela pede ao Godworken para adquirir um livro de habilidades Explosão de Cadáver para ela.",
+      "objectives": [
+        "Fale com Eithne",
+        "Dê a ela o livro de habilidades Explosão de Cadáver"
+      ],
+      "steps": [
+        "Em Bosque do Claustro, você conhece um comerciante morto-vivo chamado Eithne. (Por volta de X:168 Y:223) Durante sua introdução, ela questionará se você está do lado do Anel Negro ou da Ordem Divina - se você escolher o Anel Negro, ela se tornará hostil e atacará. Se você escolher a Ordem Divina ou opções neutras, ela informará que está procurando um tomo específico - um volume que ensina ao leitor como fazer explodir cadáveres. Escolher recuar também fará com que Eithne ataque você.",
+        "Você pode criar o livro de habilidades Explosão de Cadáver combinando qualquer livro de habilidades de Piromancia que não seja da fonte com um livro de habilidades de Necromancia que não seja da fonte. Depois de tê-lo em seu inventário, a missão será atualizada.",
+        "Depois de trocar o livro com ela, você recebe 13.450 Party Experience, e ela vai embora e desaparece. Seu mapa será atualizado com um local chamado \"Eithne's Rendezvous Point\" em Jardim de Pedra (por volta de X:566 Y:133). O corpo dela estará localizado em uma cripta próxima àquela com a escotilha onde você lutou contra o cão necromante Andras. Saqueie o cadáver e pegue a Nota de Eithne para encerrar a missão.",
+        "O fantasma de Eithne aparecerá mais tarde abaixo do quartel dos Mestre em Arx com alguns diálogos."
+      ],
+      "tips": [
+        "Já que completar a missão dela aumentará a atitude dela em relação a você para 100, reduzindo seus preços em 20%, seria sensato comprar os itens dela então.",
+        "Esta missão requer especificamente o livro de habilidades \"Explosão de Cadáver\", que pode ser obtido combinando um livro de habilidades de Necromante e Piromante sem fonte. A versão fonte \"Mass Corpse Explosion\" não funciona.",
+        "O local exato depois de dar a ela o tomo para encerrar a missão é dentro de um sarcófago nas coordenadas X:564 Y:130 Ponto de Encontro de Eithne",
+        "Há um teste de Persuasão para Inteligência, Memória ou Constituição.",
+        "Se você vender o livro que ela procura, receberá 13.450 Party Experience.",
+        "Como Eithne pode ser uma vendedora útil, você deve considerar terminar esta missão mais tarde, em vez de antes, caso a loja dela gere alguns itens úteis."
+      ]
+    },
+    "the-driftwood-arena": {
+      "summary": "A Arena de Floresta Flutuante é uma missão em Divinity: Original Sin 2, Ato II.",
+      "objectives": [
+        "Derrote os contendores com os olhos vendados OU acovarde-se e lute contra eles normalmente.",
+        "Derrote Murga e Criaturas do Vazio para conquistar o título de campeão."
+      ],
+      "steps": [
+        "Esta missão é adquirida na Taverna subterranea of Floresta Flutuante falando com Murga. Ela dirá que você não é digno de lutar com ela, o que o levará a falar com Arran para lutar primeiro com alguns outros contendores com os olhos vendados para provar seu valor.",
+        "(Nota: Não é necessário lutar com os olhos vendados, mas o método para completar a missão muda. Veja abaixo.)",
+        "Método Principal: Se você concordar em lutar com os olhos vendados, seu alcance e precisão serão reduzidos para todos os seus personagens.",
+        "Depois de derrotar esses adversários com os olhos vendados, Murga lutará contra você sozinha. Após seu segundo turno, o cativo Criaturas do Vazio escapará e forçará Murga a lutar com você. Depois que o Criaturas do Vazio morrer, você também deverá derrotá-lo para reivindicar o título.",
+        "Método Alternativo: Se você optar por se acovardar e não lutar com os olhos vendados, a luta será significativamente mais fácil, pois há um terreno elevado bem próximo a você.",
+        "Depois de derrotar os contendores, o Criaturas do Vazio não escapará e Murga lhe dirá que você não é digno de lutar contra ela. O diálogo com Murga e Arran parecerá que você foi completamente excluído da missão.",
+        "Para corrigir esse problema, ataque deliberadamente Murga e mate-a. Ela não será acompanhada por nenhum de seus amigos, desde que ela seja combatida em seu canto da arena. Depois de fazer isso, fale com Arran novamente para tentar convencê-lo (com um personagem que tenha pelo menos 4 de Persuasão) de que você merece uma chance de se tornar o campeão ao derrotar o Criaturas do Vazio.",
+        "Depois que Criaturas do Vazio e Murga forem derrotados, Arran irá coroá-lo como Campeão da Arena Floresta Flutuante e recompensá-lo. Quando terminar, você receberá uma chave para uma escotilha que o levará ao cofre da arena. Uma vez lá embaixo, abençoe a primeira Porta, passe por ela e pule ou suba a escada até a plataforma que tem um \"Pot Still\". Gire a válvula do Pot Still para impedir que os canos soprem ar petrificante. Isso permitirá que você abra a próxima porta. Um dos baús tem \"Key of the One\", que permitirá que você destranque a porta da arena na Academia na Ilha Sem Nome mais tarde."
+      ],
+      "tips": [
+        "Se você criou um personagem customizado, o Domo de Proteção pode realmente ajudar nessa luta, já que você ficará basicamente amontoado (em uma bola mortal) e incapaz de atacar de longo alcance.",
+        "Certifique-se de pré-lançar quaisquer transformações polimórficas, escudos, buffs ou regens (ou venenos em seus amigos mortos-vivos) que você queira com antecedência. Tenha cuidado com as transformações; sua venda impedirá que você use Bull Horns ou Spread Your Wings em toda a sua extensão.",
+        "Se o seu personagem tiver uma etiqueta de Vilão ou Fora da Lei, você pode pedir a Effie, a comerciante de ervas, para envenenar a equipe em conflito. Após um teste de persuasão bem-sucedido, ela concordará em fazê-lo e o time inimigo ficará permanentemente lento. Isso afeta apenas a primeira luta, mas é uma escolha sem consequências, pois não afeta o resultado da missão. Você também aprende que todo mundo trapaceia na arena conversando com os outros clientes e, portanto, a reviravolta é justa na Arena Floresta Flutuante.",
+        "Há um local elevado um pouco à direita, o que é muito útil ao jogar uma bola mortal, pois parece que alguns dos contendores tendem a entrar no alcance corpo a corpo.",
+        "A primeira luta pode ser facilitada com convocações, pois eles não estão vendados.",
+        "Este Criaturas do Vazio não é tão resistente quanto o da luta com Alexander, nem é tão contundente quanto o de Hollow Marshes.",
+        "O Criaturas do Vazio tentará lançar Shackles of Pain em um de seus personagens, então certifique-se de manter alguma Armadura Física o tempo todo.",
+        "Depois de completar a missão, você pode abrir uma escotilha para recompensas adicionais. Existem válvulas à direita e à esquerda (subindo a escada) além da primeira porta que desligarão o vapor.",
+        "Se você conseguir se afastar o suficiente no primeiro turno e entrar no modo furtivo no segundo com um personagem, o Criaturas do Vazio e o Murga provavelmente se matarão. Este é um método útil para vencer a luta quando estiver subnivelado.",
+        "Para conferir o status de venda permanente, seu capacete não está equipado e uma venda está equipada. Se você ainda estiver usando a Armadura do Tirano, isso ativará todos os efeitos de status debilitantes como penalidade por não usar o conjunto completo.",
+        "Se você tentou a luta (com os olhos vendados ou não) e falhou, Murga se recusará a lutar com você novamente e você não poderá prosseguir com a reivindicação do título de campeão. Para progredir na missão, ataque Murga fora do ringue (próximo à gaiola Criaturas do Vazio) e mate-a. Se você retornar a Arran, ele dirá que Murga morreu fora do ringue e você terá a opção de desafiar o Criaturas do Vazio (teste de persuasão) para reivindicar o título."
+      ]
+    },
+    "the-missing-magisters": {
+      "summary": "The Missing Mestres é uma missão em Divinity: Original Sin 2, Ato II.",
+      "objectives": [
+        "Aprenda sobre os Mestres desaparecidos.",
+        "Encontre Higba, o principal suspeito da investigação. (Opcional)",
+        "Procure evidências que provem que Higba (ou outra pessoa) é o assassino.",
+        "Enfrente o assassino.",
+        "Apresente as evidências do assassino ao Mestre Carver."
+      ],
+      "steps": [
+        "Ao falar com Mestre Carver ou Mestre Caryl, você descobrirá que vários Mestres desapareceram e que eles suspeitam que Higba tenha algo a ver com seus desaparecimentos.",
+        "Higba, o principal suspeito, está escondido em um barril de peixe em um depósito no Porto Floresta Flutuante. Quando você interagir com um dos barris, Higba falará com você e alegará que ele é “inocente” e quer que você o ajude a escapar de Floresta Flutuante. (Falar com ele também iniciará a missão Strange Cargo, caso você ainda não tenha falado com ele.)",
+        "Se você decidir ajudá-lo a escapar e fazê-lo com sucesso, ele dará sua opinião sobre quem ele acha que pode ser o culpado - o cozinheiro das tavernas. (Leia o guia da missão para obter mais detalhes.) Ele também revelará um potencial Essencialista para o Powerful Awakening.",
+        "Opcional: Se você já completou a missão Powerful Awakening, você pode lançar Visão Espiritual dentro da Black Bull Tavern para encontrar o fantasma de um dos Mestres desaparecidos, Harrick. Conversar com Harrick revelará as circunstâncias de sua morte horrível.",
+        "Se você for até a taverna, verá Stewart, um elfo sentado em uma mesa do lado de fora. Conversar com ele revelará que os Mestres suspeitam erroneamente de Higba e que ele quer que você o ajude a descobrir o verdadeiro. Falar com ele irá recompensar 1.000 EXP.",
+        "Se você entrar na taverna e for para a cozinha com um personagem que tenha Raciocínio alto o suficiente (15 foi demonstrado ser suficiente), eles descobrirão uma Tábua Solta no chão. Você pode precisar se esgueirar para revistá-lo, caso seja considerado roubo.",
+        "Método 1: Você encontrará um anel Mestre ensanguentado dentro desta tábua solta na cozinha da taverna. Se você tentar interrogar a cozinheira sobre esse anel, você terá a opção de denunciá-la aos Mestres, não fazê-lo ou pedir suborno. Se você não decidir ficar do lado dela, você entrará em uma briga com ela. Matá-la vale 4k EXP em DE.",
+        "Depois que ela morrer, você encontrará uma nota incriminatória em seu cadáver que poderá levar ao Mestre Carver para denunciar. Se você ler a nota, descobrirá que a comida que ela prepara contém potencialmente partes do corpo humano canibalizadas. (Como alternativa, você pode roubar o bilhete incriminador da cozinheira sem confrontá-la.)",
+        "Segredo: Se você comprar um Ensopado de Carne nesta taverna e fizer um elfo comê-lo, você aprenderá sobre um assassinato ocorrido com um Mestre. Isso irá recompensá-lo com 2.000 EXP. (Nota: Esta recompensa não será concedida após o encerramento da missão, portanto, certifique-se de fazê-lo antes de denunciar o assassinato.)",
+        "Neste momento, informe o cozinheiro ao Mestre Carver com o anel ou bilhete. Se você confrontou a cozinheira e a matou, a missão será encerrada e você será recompensado com 5.000 EXP e alguns itens. A missão Strange Cargo também será encerrada, mas você está livre para ajudar Higba a escapar agora (por incrível que pareça, ele ainda não está a salvo dos Mestres da cidade, então você precisará ter cuidado).",
+        "Método 2: Se você denunciou a cozinheira ao Mestre Carver sem confrontá-la e matá-la primeiro, Mestre Carver enviará um Mestre para investigar a cozinheira e ver se há alguma verdade em suas afirmações. Embora o Mestre tente prender a cozinheira, a cozinheira irá matá-la e atacar você, forçando você a matar a cozinheira de qualquer maneira.",
+        "Method 3 : If you report to Stewart (the elf outside the tavern) after killing the cook and say that you haven't reported it Mestre Carver yet, he will go and report it instead. Depois, ao falar com Mestre Carver, você será recompensado com 5.000 EXP, mas nenhum item.",
+        "Final Alternativo: Se você concordou em não revelar o segredo do cozinheiro, você pode matar Mestre Carver (você também terá que matar seu assistente próximo, a menos que use uma habilidade de Teletransporte para colocá-lo longe o suficiente de seu assistente no prédio antes de atacá-lo) para encerrar a missão. Depois, você pode falar com a cozinheira, que parece satisfeita com a notícia. O arquivo da missão indicará: “Os patronos do Black Bull continuarão a desfrutar do ensopado especial de Wyvlia”. isso concede 2800EXP"
+      ],
+      "tips": []
+    },
+    "the-snoozing-adventurer": {
+      "summary": "O Aventureiro Soneca é uma Missão em Divinity: Original Sin 2.",
+      "objectives": [
+        "Fale com o aventureiro adormecido",
+        "Fale com o baú",
+        "Fale com o Aventureiro e finja ser sua mãe para conseguir “A Palavra”."
+      ],
+      "steps": [
+        "No segundo andar da Black Bull Tavern (X:307 Y:134), há um aventureiro adormecido. Se você tentar abrir o baú que está na frente dele, ele solicitará uma senha. Nenhuma das opções funcionará neste momento.",
+        "Se você falar com o aventureiro adormecido após tentar abrir o baú e fingir ser sua mãe, ele acidentalmente revelará a senha, que é “A Palavra”. Fale com o baú novamente e dê a senha, e a missão será encerrada com as recompensas sendo qualquer saque que você encontrar no baú.",
+        "Alternativamente, você pode simplesmente destruir o baú, que renderá o mesmo saque e também encerrará a missão desta forma.",
+        "Aviso: se você decidir arrombar o baú, o baú será desbloqueado com sucesso, mas a missão falhará e não será fechada. Você precisará destruir o baú para encerrar a missão se fizer desta forma. Este bug foi corrigido na Edição Definitiva."
+      ],
+      "tips": [
+        "Se você já possui a tag Bufao em um personagem, “The Word” já estará disponível para você abrir o baú."
+      ]
+    },
+    "the-merchant": {
+      "summary": "O Mercador é uma Missão em Divinity: Original Sin 2. O fantasma de Baran Levere quer que você mate o homem que o assassinou e roubou sua identidade.",
+      "objectives": [
+        "Mate o impostor ou consuma o espírito de Baran Levere"
+      ],
+      "steps": [
+        "Depois de aprender a Visão Espiritual, lance-a dentro da Taverna perto dos dois baús, e você poderá encontrar o espírito de Baran Levere.",
+        "Mate o impostor de Baran Levere.",
+        "Reporte ao espírito."
+      ],
+      "tips": [
+        "Ifan reconhecerá Callo instantaneamente na conversa, revelando posteriormente que você é um deus acordado e fará com que ele ataque."
+      ]
+    },
+    "lost-and-found": {
+      "summary": "Achados e perdidos é uma missão em Divinity: Original Sin 2.",
+      "objectives": [
+        "Avancar a missão de Achados e Perdidos."
+      ],
+      "steps": [
+        "Lagan pode ser encontrado em Costa do Ceifador, pescando nos arredores de Floresta Flutuante, aproximadamente em torno das coordenadas X:245, Y:57. Você não precisa falar com ele para encontrar o objetivo da missão.",
+        "O anel (Anel de Cobre) está diretamente na frente de Lagan na água. Um valor de Raciocínio de pelo menos 12 deve permitir que você localize o anel. No entanto, tenha cuidado, pois depois de saquear o anel, 5 Slippery Voidlings e 1 Voidwalken Deep-dweller do 10º nível irão aparecer imediatamente, fazendo com que Lagan fuja para um lugar seguro.",
+        "Assim que todos os Criaturas do Vazio forem derrotados, Lagan retornará à sua posição original e você poderá falar com ele novamente. Agora você terá a opção de dar o anel a ele em um ato de caridade ou ficar com o anel para você. Se você passar em um teste de fala, você também pode extorquir ele por uma recompensa (iniciará um teste de persuasão de Inteligência/Sutileza/Memória/Constituição) de 53-58g.",
+        "Depois de entregar o anel a ele, você ganhará 5.000XP e a missão terminará. Se você não entregar o anel a ele, você não ganhará nenhum XP e a missão permanecerá incompleta até que você entregue o anel a ele.",
+        "(Se você não der o anel a ele e depois matá-lo, a missão terminará e você ganhará 2.000XP, o registro dirá que Lagan morreu.)"
+      ],
+      "tips": [
+        "Use a tecla Alt para localizar o anel.",
+        "Coloque seus atacantes de longo alcance na plataforma alta usando a escada lateral, movendo o Barril de Petróleo preventivamente para algum lugar onde ele não será usado contra você. Isso os tornará acessíveis por combate corpo a corpo apenas por meio de uma longa caminhada ou da habilidade de teletransporte.",
+        "Certifique-se de que seu grupo esteja equipado para lidar com nuvens de choque e vapor. O verdadeiro perigo desta luta são as muitas poças de água que os sapos utilizam para atordoar o seu grupo."
+      ]
+    },
+    "the-burning-prophet": {
+      "summary": "O Profeta Ardente é uma Missão em Divinity: Original Sin 2. Uma breve descrição vai aqui.",
+      "objectives": [
+        "Acenda todas as cinco tochas ao mesmo tempo",
+        "Fale com a estátua"
+      ],
+      "steps": [
+        "Em Reapers Bluffs, há uma estátua incomum nas colinas montando guarda sobre uma série de tochas. Você precisa ter todas as cinco tochas acesas ao mesmo tempo para poder falar com a estátua. Se você for muito lento as tochas apagarão e será necessário reiniciar o ciclo. A maneira mais fácil de fazer isso é usar uma bola de fogo ou supernova no centro, acendendo todas as tochas instantaneamente. Se você não tiver um grande feitiço pirocinético, você pode cobrir a área com óleo ou veneno e incendiar a superfície. Depois de acender todas as cinco tochas, um arco-íris aparecerá e a estátua falará com você. Você pode selecionar sua recompensa e ganhar 6.950 XP em DE."
+      ],
+      "tips": [
+        "Use um feitiço de fogo para acender todas as tochas de uma vez, como bola de fogo, supernova ou adagas abrasadoras.",
+        "Cubra a área com óleo ou veneno e depois acenda",
+        "A localização da estátua é X:157 Y:19",
+        "Receba recompensas comuns e um Livro da Profecia."
+      ]
+    },
+    "wishful-thinking": {
+      "summary": "Ilusões Ingênuas é uma missão em Divinity: Original Sin 2, Ato II. Ao encontrar uma lâmpada na praia, você terá a oportunidade de realizar um desejo. Mas que sorte você terá?",
+      "objectives": [
+        "Fale com o Djinn.",
+        "Mate o Djinn ou realize um de seus desejos.",
+        "Passe na verificação de fala e receba um bom desejo."
+      ],
+      "steps": [
+        "Em uma praia a sudoeste de Floresta Flutuante, perto das coordenadas x:193 y:14, você encontrará uma Lâmpada Antiga no chão. Usá-lo lhe dará a opção de esfregar a lâmpada ou destruí-la. Esfregar a lâmpada irá liberar o Djinn dentro dele, onde você poderá ter uma longa conversa com ele. Destruí-lo libertará o Djinn da lâmpada e iniciará imediatamente o combate.",
+        "Solução simples: Com base em vários relatórios, o Djinn realmente não oferece nenhuma recompensa significativa o suficiente que valha a pena considerar, então apenas mate-o e pegue a EXP. A única coisa a ter em mente é que o nível do Djinn é baseado no seu, o que significa que você pode ganhar mais EXP se decidir segurar a lâmpada por enquanto e lutar contra o Djinn mais tarde.",
+        "Solução Longa: Você deve passar por um teste híbrido de fala e Persuasão, onde dependendo de você escolher a combinação certa ou não, você pode acabar lutando contra ele ou ter a opção de escolher entre uma variedade de recompensas que podem ser boas ou ruins. Certifique-se de salvar antes de iniciar esta missão.",
+        "Aviso: Não se deixe enganar pelo \"Sucesso na Persuasão!\" mensagem. Alta Persuasão permitirá que você \"passe\" neste teste inicial mesmo que a escolha seja realmente ruim.",
+        "Cimitarra de Djinn",
+        "Presente roubado de Djinn",
+        "Mestres irão querer inspecionar você constantemente",
+        "Presente de Djinn (destinado a ser vendido)",
+        "Livro de contos infantis"
+      ],
+      "tips": [
+        "Se você matar o Djinn, você obterá uma Lâmpada Oca no valor de 2.000 Ouro e EXP que depende do seu nível atual, já que o nível do Djinn aumenta com o seu: Nivel Djinn Mate XP 10 5.575 11 7.725 12 10.775 16 40.125 17 55.800 20 149.850 21 208.250",
+        "Escolher qualquer desejo (bom ou ruim) sempre deixará o personagem com a Hollow Lamp 9.750 EXP (ou 6.950 em DE).",
+        "Você pode segurar a lâmpada em seu inventário e convocar o Djinn em um local mais público, como o Floresta Flutuante Marketplace, para tornar a batalha significativamente mais fácil. Alternativamente. o Djinn pode ser facilmente derrotado trazendo sua lâmpada para a cabana de Jahan em Bosque do Claustro. Jahan será capaz de derrotar o Djinn sozinho em seu primeiro turno.",
+        "Se você decidir destruir a lâmpada, uma luta começará automaticamente. Você ganhará EXP matando o Djinn, mas NÃO receberá uma Hollow Lamp.",
+        "Salvar a luta das lâmpadas até Arx ou mesmo até o “pós-jogo” não terá diálogos extras diferentes, eles permanecem os mesmos quando e onde você os aciona. Isso pode fornecer algumas lacunas na trama em relação a decisões que já foram tomadas ou personagens que podem não ser mais relevantes."
+      ]
+    },
+    "window-of-opportunity": {
+      "summary": "Janela de oportunidade é uma missão em Divinity: Original Sin 2.",
+      "objectives": [
+        "Ajude Hannag a derrotar os Mestres OU ajude os Mestres a derrotar Hannag."
+      ],
+      "steps": [
+        "Nas ruínas de Bosque do Claustro (perto do waypoint), você encontrará uma Feiticeira lutando contra alguns Mestres. Você precisará se esquivar das várias nuvens de vapor e da magia lançada para alcançá-la. Alternativamente, você pode abordá-la facilmente teletransportando-se para perto dela. De qualquer forma, ela se teletransportará para uma área mais alta depois que você falar com ela, e os Mestres a seguirão até lá.",
+        "Dica: Se você correr direto em direção a ela, você deve chegar até ela pouco antes de ela começar a lançar sua técnica de lava letal.",
+        "Se você falar com o Mestre Knight, ofereça-se para ajudá-lo a matá-la, o que lhe dará experiência. Isso não desencadeará uma briga com Hannag, por isso é seguro selecionar.",
+        "Se você falar com Hannag agora, você pode escolher ficar do lado dela ou matá-la. Para convencê-la de que você está do lado dela, você precisará passar por um teste de persuasão e fala.",
+        "Dica: Se você não tem Persuasão alta o suficiente, mas quer ajudar Hannag, é recomendado que você mate os Mestres sem falar com Hannag primeiro.",
+        "Lado Hannag: Se você optar por ajudar Hannag e matar os Mestres, tente matá-los o mais rápido possível para evitar que ela se envolva na luta. (Há uma chance de que ela se sacrifique, fazendo com que você tenha que passar pela mesma difícil luta Criaturas do Vazio conforme detalhado no Lado dos Mestres abaixo.)",
+        "Depois de derrotar os Mestres, leia o seguinte antes de falar com ela novamente.",
+        "Bug sério: Não pergunte imediatamente a Hannag sobre como dominar sua Essência, ou a missão pode não ser encerrada corretamente. Se você fizer isso, ela apenas lhe dará a recompensa da missão e potencialmente desaparecerá desta área.",
+        "Quando você falar com ela, encerre a conversa imediatamente e ela irá interrompê-lo e lhe dar um Planar Gateway Skillbook, bem como a recompensa da missão (um item raro junto com algumas outras guloseimas), e então encerrar a missão.",
+        "Depois que esta missão for encerrada, fale com ela novamente e você poderá perguntar a ela sobre como dominar sua Essência, o que iniciará a missão On the Ropes.",
+        "Lado dos Mestres: Se você optar por ajudar os Mestres, esteja preparado para uma luta muito difícil. Hannag se sacrificará para abrir vários portais que invocam continuamente Criaturas do Vazio. Esses portais não sofrem danos de ataques físicos e só podem ser danificados por magia.",
+        "Em algum momento durante a luta, Hannag “renascerá” como um morto-vivo que pode usar um ataque mágico de lava que mata instantaneamente. Ela deveria ser morta o mais rápido possível. Uma estratégia simples é tentar atordoá-la logo no início, para que ela não possa se sacrificar. Ela não tem nenhuma imunidade e possui uma quantidade bastante baixa de Armadura Física.",
+        "Se o Mestre Knight ainda estiver vivo após a luta, você poderá falar com ele para obter a recompensa da missão (que é a mesma recompensa da missão de ajudar Hannag). Como um bônus adicional, você pode matar os Mestres depois, pois eles não servem mais a nenhum propósito.",
+        "Aviso: isso o impedirá de participar da missão On the Ropes, que não é recomendada para iniciantes. Alternativamente, se você for primeiro aos Pocos Negros, poderá completar On the Ropes sem nunca falar com Hannag (DE)."
+      ],
+      "tips": [
+        "7.500 experiência em grupo por se oferecer para enfrentar a Feiticeira pelos Magistrados. A maneira mais fácil é usar Peace of Mind, pular ao lado dela com qualquer feitiço (o chat é iniciado) e quando a batalha começar você vai primeiro. Tire sua armadura física e derrube-a com seu personagem Peace of Mind. Fim do jogo, você vence.",
+        "Você pode convencer a Essência de que está do lado dela passando em um teste de Inteligência, Memória ou Persuasão de Constituição. Você recebe 7.500 pontos de experiência de grupo adicionais.",
+        "Ficar do lado de Hannag lhe renderá 22.500 EXP (7.500 para cada Mestre), um item raro, e ela pode lhe dar um novo slot de fonte.",
+        "Ficar do lado dos Mestres é muito mais difícil, mas lhe renderá 97.650 EXP e um item épico. Observe que você deve manter o Mestre Knight vivo (os outros dois não importam) para obter a maior parte da EXP e da recompensa (cerca de 56.500 EXP). A EXP pode variar um pouco com base em quantos Criaturas do Vazio passam pelos portais. Matar Hannag antes que um portal tenha a chance de gerar qualquer Criaturas do Vazio impedirá que isso aconteça. Quaisquer portais que já tenham gerado Criaturas do Vazio continuarão gerando-os.",
+        "Uma maneira muito fácil de eliminar os Mestres é simplesmente teletransportá-los para o fogo da Essênciaress. Como ela lança bolas de fogo fora da batalha, elas se machucarão durante o seu turno enquanto você espera.",
+        "Hannag vende Essência Skillbooks. Vale a pena roubá-la para roubar alguns dela de graça, mas não se esqueça de economizar antes de fazer isso, caso seja pego. Geralmente, evite fazer com que a barra inferior (no sistema de furto de carteira) fique vermelha.",
+        "Ifan tem opções de diálogo especiais relacionadas ao Deathfog se você souber que ela inventou o dispositivo Deathfog que matou os elfos. Isso pode acontecer com ela viva ou com seu espírito, e se ela estiver viva ele pode optar por matá-la por sua invenção."
+      ]
+    },
+    "business-rivals": {
+      "summary": "Rivais de Negócio é uma missão em Divinity: Original Sin 2. Uma breve descrição vai aqui.",
+      "objectives": [
+        "Ajude Marg a se livrar de Grog ou a se livrar de Marg"
+      ],
+      "steps": [
+        "Grog, o Troll, e Marg, o Troll, têm um negócio concorrente, ambos querem que você mate o outro. Mas tenha muito cuidado, ambos são inimigos formidáveis ​​que podem atingir alguns de seus personagens mais fracos. Antes de lutar contra os trolls, certifique-se de estar preparado e com o jogo salvo.",
+        "Você pode passar no teste de persuasão para pedir a Grog que baixe o pedágio da ponte. Ele permitirá que você passe com 4.997 ouro. Marg inicialmente cobra apenas 3 de ouro e pode ser persuadido a cobrar apenas 1. Se você escolher matar Grog por Marg, após a morte de Grog, Marg escolherá implementar as táticas de negócios de Grog e cobrar 15.000 de ouro para cruzar no futuro.",
+        "Se você escolheu matar Marg, ao retornar até ele, Grog lhe dará uma opção de diálogo para aumentar a recompensa, mas escolher esta opção não produz resultados reais. Ele dará uma pequena recompensa e concederá ao personagem principal falante a habilidade Armadura Reativa."
+      ],
+      "tips": [
+        "Aplicar \"queima\" em Grog e \"envenenado\" em Marg remove o efeito de regeneração do sangue de troll. Isso é sugerido no livro \"T is for Trolls\" encontrado no jogo em Floresta Flutuante.",
+        "Tanto Grog, o Troll, quanto Marg, o Troll, são imunes aos efeitos de status Knocked Down e Petrified.",
+        "Se você não matar nenhum dos trolls, Grog, o Troll, bloqueará a ponte de toras para Arx e o único pedágio que ele desejará é SANGUE.",
+        "Matar Grog dá 38.000 Experiência e tem chance de dropar itens lendários.",
+        "Aplique o combo de grupo em Grog para matar em uma fase: (Bleed Fire + Rupture Tendons) + Chicken Claw OU Aterrorizado",
+        "Utilize o terreno de lava próximo no claustro com Terrain Transmution para matar Grog facilmente"
+      ]
+    },
+    "the-ugly-little-bird": {
+      "summary": "O passarinho feio é uma missão em Divinity: Original Sin 2. Uma galinha de aparência doentia quer que você a mate. Você fará isso?",
+      "objectives": [
+        "Encontre Ferno",
+        "Convença-o de que é uma fênix (opcional).",
+        "Queime-o com fogo ou mate-o."
+      ],
+      "steps": [
+        "Ao norte de Floresta Flutuante, nas coordenadas X:353 Y:255,, há uma galinha de aparência doentia em uma fazenda chamada Ferno. Fale com ele com o talento amigo de estimação por 5400XP. Você pode persuadi-lo a deixá-lo matá-lo, ou se você tiver a etiqueta de estudioso (como Sebille e O Príncipe Vermelho) e o talento de amigo de estimação, no entanto, você pode convencê-lo de que é na verdade uma fênix e que queimando-o vivo, você pode despertar as memórias reais da galinha e deixá-la ressurgir das cinzas como uma verdadeira fênix.",
+        "Independentemente da sua escolha, basta lançar alguns feitiços de fogo sobre ele e ele se transformará em um ovo de fênix. Você pode então decidir mantê-lo ou comê-lo. Se você comê-lo, aprenderá a habilidade “Phoenix Dive”. De qualquer forma, esta missão fácil está concluída. Observe que você não pode optar por comer o ovo mais tarde, depois de pegá-lo."
+      ],
+      "tips": []
+    },
+    "treated-like-cattle": {
+      "summary": "Tratado como gado é uma missão em Divinity: Original Sin 2. Um par de vacas precisa da sua ajuda para restaurar sua forma humana. Você vai ajudá-los?",
+      "objectives": [
+        "Fale com as vacas, Geraldine e Mabel.",
+        "Encontre a poção da Bruxa.",
+        "Traga a poção para as vacas."
+      ],
+      "steps": [
+        "Em uma fazenda ao norte de Floresta Flutuante, você encontrará um par de vacas que na verdade são duas pessoas que foram polimorfadas e escravizadas por uma bruxa. Você precisará do talento Amigo dos Animais para falar com eles. Eles querem voltar à sua forma humana e implorar por sua ajuda. (A missão também pode ser iniciada simplesmente pegando a chave da Casa da Bruxa, que está localizada no lado esquerdo da casa, apoiada em uma grande pedra.)",
+        "A casa da Bruxa fica bem ao lado das vacas. Entre e pegue o Olho da Bruxa e, em seguida, destranque a escotilha para o porão (é necessário Thievery 4). Se você não tiver a habilidade necessária de Ladrão, poderá lutar contra a bruxa em Bosque do Claustro pela chave do porão. Para detalhes sobre a luta das Bruxas, veja Cadáver de Alice Alisceon.",
+        "No porão você encontrará dezenas de ratos que explodirão nas proximidades. Ataque os buracos nas paredes para impedi-los de aparecer constantemente. Você também pode encontrar uma alavanca no chão que abrirá a porta para a próxima sala.",
+        "Pegue a Poção da Bruxa na próxima sala. Vá para fora e dê a poção para uma das vacas. Então, você precisará voltar para a cabana da bruxa e matar o sapo gigante na cela para encontrar o livro de receitas da bruxa, que contém a receita para fazer uma poção preparada pela bruxa. Nota: Não leve as duas poções para as duas vacas ao mesmo tempo, pois isso concede apenas 13.450 XP, em vez de dobrar esse valor se você fizer isso conforme indicado acima. Você precisará alimentar ambas as vacas com poções para completar a missão. Ter as tags Scholar e Mystic permitirá que você decifre o livro de receitas para elaborar a Poção da Bruxa.",
+        "Se você não conseguir decifrar o livro, você terá apenas uma poção para levar às vacas e, nesse caso, você será solicitado a escolher em qual vaca usá-la. A receita para fazer a poção é Augmentor + Boletus + Witch's Eye (o olho é consumido no processo). Você não precisa ler o livro para poder elaborá-lo.",
+        "Os comerciantes às vezes vendem ambos. Um Boleto está do lado de fora da casa da Bruxa em X:387, Y:204, perto da árvore branca. Use Show World Tooltip (Alt esquerdo) para identificá-lo com mais facilidade. Outro está em X:555, Y:319 e outro em X:231, Y:152. Uma planta Augmentor cresce perto do barqueiro da Ilha Bloodmoon por volta de X:163, Y:242.",
+        "Crie a segunda Poção da Bruxa e leve ambas as poções de volta às vacas para curá-las. Se você pedir explicitamente uma recompensa, receberá apenas 8.075 XP por vaca, mas se não pedir nada em troca, receberá 13.450 XP por vaca. A missão será encerrada.",
+        "Ambos agora podem ser encontrados em Floresta Flutuante Square próximo ao Town Crier depois de serem curados e a missão encerrada. Mabel pode ser convencida a lhe dar livros de receitas de graça (ou eles podem ser comprados), e Geraldine pode ser convencida a lhe contar a localização de seu estoque particular.",
+        "Alternativa Mercenária: Se você fizer um personagem beber a Poção da Bruxa, seu personagem se transformará permanentemente em uma vaca e a missão será \"fechada\" instantaneamente. Você pode fazer isso com um mercenário contratado para não afetar nenhum dos membros do seu grupo.",
+        "Alternativa de mochila: Durante o diálogo, antes de alimentar qualquer uma das vacas com a poção, um aliado pode tirar a poção de sua mochila. Apesar disso, você ainda pode alimentar qualquer uma das vacas com ele sem usá-lo. Depois, seu aliado (ou você) pode alimentar a outra vaca com a poção. (Desatualizado, não funciona mais)",
+        "Nova alternativa de mochila: Durante o diálogo, antes de alimentar qualquer uma das vacas com a poção, peça a um aliado para tirar a poção de sua mochila; depois jogue-o no chão. Isso permite que você alimente uma vaca com a poção e, em seguida, use qualquer membro do grupo para pegar a poção deixada cair; permitindo que você cure o outro.",
+        "Possível bug: Esta missão parece estar em algum tipo de cronômetro. Se você demorar muito para completá-la, as vacas irão desaparecer e a missão será encerrada dizendo que as vacas fugiram.",
+        "Bug sério: Houve muitos relatos de que as vacas podem estar permanentemente desaparecidas de sua área designada a qualquer momento, ou mesmo antes de encontrá-las, impedindo você de completar esta missão. Se isso ocorrer, você deve seguir a Alternativa Mercenária acima para encerrar a missão por conta própria."
+      ],
+      "tips": [
+        "O sapo no porão pode ser morto e saqueado mesmo estando do outro lado das barras intransponíveis.",
+        "O boleto pode ser ganho como recompensa em certas missões.",
+        "O boleto também pode ser encontrado a sudeste da casa da bruxa, por volta de X:388 Y:204 perto da árvore branca, Mostrar dica do mundo (Alt esquerdo) para facilitar a pesquisa. Outro está em X:555 Y:319 e outro em 231.152.",
+        "Se você ou algum de seus companheiros acidentalmente bebeu a poção e se transformou em uma vaca, você pode desfazer o efeito bebendo a outra poção, usando Chicken Claw neles ou matando o referido personagem e ressuscitá-lo com um pergaminho.",
+        "Depois de curar ambos, você pode roubá-los facilmente no campo para conseguir alguns bons livros de artesanato."
+      ]
+    },
+    "saheilas-people-act-4": {
+      "summary": "Esta página não faz sentido, está rotulada como Gente de Saheila mas fala um pouco sobre o Signet de Saheila.",
+      "objectives": [
+        "Depois de salvar Amyro, concorde em entregar um Signet of Saheila ao seu povo."
+      ],
+      "steps": [
+        "Liberte Amyro, veja a missão The Imprisoned Elf.",
+        "Amyro lhe dará o Signet de Saheila e pedirá que você o entregue a um bando de elfos livres."
+      ],
+      "tips": [
+        "???",
+        "???"
+      ]
+    },
+    "a-danger-to-herself-and-others": {
+      "summary": "Um perigo para si mesma e para os outros é uma missão em Divinity: Original Sin 2. Em suas viagens, você encontra um médico fora de si preocupado com um paciente recente. Acontece que o paciente sofre de algum tipo de doença. Você será capaz de ajudá-la?",
+      "objectives": [
+        "Encontre o curandeiro Gregorius Swann perto do Cemitério Jardim de Pedra.",
+        "Convença-o a deixar seu grupo entrar na casa dele para ver o paciente.",
+        "Entre na adega.",
+        "Cure a mulher. (escolha, requer etiqueta SCHOLAR)",
+        "Mate a mulher. (escolha)"
+      ],
+      "steps": [
+        "A nordeste do cemitério de Jardim de Pedra, você encontrará a casa de um curandeiro. Convença-o a lhe contar sobre seus problemas e deixe você entrar na casa dele para curar um Essencialista aflito.",
+        "Siga a curandeira até o porão e, a partir daqui, você terá 2 opções: matá-la ou curá-la. Se você abordá-la com um personagem não-Erudito, não haverá opção de curá-la e o único recurso é matar todos os inimigos que aparecerem. Se você abordá-la com um personagem [Estudioso], entretanto, você pode apontar que ela está sofrendo de um ferimento de trepanação, e o curandeiro pedirá que você não a mate durante a luta que se segue para que ele possa tentar curá-la. Em qualquer caso, ambos os caminhos levarão ao sourcerer e atacarão você, convocando 4 inimigos que se juntarão a ela na luta (eles são rotulados como Angústia de Natalie, Fúria de Natalie, Desespero de Natalie e Medo de Natalie)",
+        "Na luta que se segue, você enfrentará 4 monstros emocionais de Natalie e a própria Natalie. Cada um concederá 10775XP (2700 em Definitivo) quando morto. Se você decidir curá-la, terá que enfraquecê-la, deixando-a com pouca saúde. No momento em que você a enfraquece, porém, todas as emoções desaparecem. Assim, para ganho máximo de XP, é crucial matar todas as 4 emoções antes de enfraquecê-la.",
+        "Depois de enfraquecê-la com sucesso, você iniciará um diálogo para iniciar a cirurgia. Para garantir que ela não morra devido à cirurgia, você precisará iniciar a operação o mais rápido possível. Observe que há uma verificação de estatísticas oculta de Inteligência e Refinamento necessária para realizar a cirurgia com sucesso. É bastante baixo, entretanto, simplesmente lançar Clear Mind em qualquer personagem com estatísticas base de 10 deve ser suficiente para limpar o teste. Depois, escolha as opções de diálogo: \"Peça a Swann para ajudar a mantê-la firme.\" “Selecione uma pinça delicada e tente remover com cuidado o verme” e por fim “Feche lentamente a ferida”. Você a curará com sucesso e receberá 13450XP por seus problemas. Fale com Gregorius Swann para obter 50 Atitude e uma recompensa de qualidade épica à sua escolha. Ele também estará disponível como curandeiro e comerciante a partir de agora (seu feitiço de cura causará danos aos mortos-vivos). A missão está concluída neste ponto.",
+        "Se ela não sobreviver à cirurgia, você não ganhará XP e perderá pontos de atitude com Swann. A missão será completada, como se você mesmo a tivesse matado (exceto que você não receberá nenhum XP por matá-la em comparação com se você seguisse a rota “mate-a” no início).",
+        "Se você decidir matá-la, simplesmente acabe com todos os inimigos e a missão estará completa. Você pode falar com o fantasma dela depois para saber mais sobre o que os Mestres sujeitam os Essencialistas após capturá-los. Você pode então convencer Swann a examinar seus restos mortais e falar com ele novamente para aprender a receita da granada Mind Maggot."
+      ],
+      "tips": [
+        "Use um personagem [SCHOLAR] para persuadir Gregorius Swann a deixar você ajudar",
+        "Use um personagem [SCHOLAR] ao se aproximar de Natalie Bromhead para curá-la."
+      ]
+    },
+    "a-trial-for-all-seasons": {
+      "summary": "Um julgamento para todas as estações é uma missão em Divinity: Original Sin 2. Ao se deparar com um braseiro, você pode participar de um julgamento para elfos. Você terá sucesso?",
+      "objectives": [
+        "Fale com The Tongue of Flame e peça para experimentar o teste.",
+        "Conclua o teste.",
+        "Derrote os Desafiadores."
+      ],
+      "steps": [
+        "Uma espécie de estrutura élfica pode ser encontrada a leste do Waypoint Floresta Flutuante-field, do outro lado do rio. Haverá quatro estátuas cercando um braseiro no local. (coordenadas X; 445, Y:340)",
+        "Para passar no teste, você precisará gerar superfícies ou nuvens específicas perto das quatro estátuas.",
+        "O enigma é:",
+        "Hero of Winter - Crie uma superfície de gelo. Gere uma superfície de gelo diretamente usando habilidades (Hail Strike, Freezing Arrow, Ice Fan).",
+        "Gere uma superfície de gelo combinando uma superfície de água (chuva, balão de água, flecha de água) e uma habilidade que congela superfícies de água em superfícies de gelo (resfriamento global ou explosão de inverno).",
+        "Hero of Autumn - Crie uma nuvem de vapor eletrificada. Gere uma Nuvem Steam Eletrificada diretamente usando habilidades (Circuito Fechado, Flecha de Nuvem Estática).",
+        "Gere uma nuvem de vapor eletrificada combinando primeiro uma superfície de água (chuva, balão de água, flecha de água) e uma superfície de fogo (flecha de fogo, adagas abrasadoras, mergulho de fênix) para gerar uma nuvem de vapor. Em seguida, choque a Nuvem Steam com uma habilidade que define o status Chocado (Toque Chocante, Descarga Elétrica, Flecha Chocante).",
+        "Herói do Verão - Crie uma Nuvem de Fogo. Gere uma Nuvem de Fogo diretamente usando habilidades (Laser Ray, Summon Fire Slug).",
+        "Gere uma Nuvem de Fogo convertendo uma Superfície de Fogo (Fire Arrow, Searing Daggers, Phoenix Dive) em uma Nuvem usando o feitiço Aerotheurge Vaporize.",
+        "Herói da Primavera - Crie uma Superfície de Sangue. Gere uma Superfície de Sangue diretamente usando habilidades (Raining Blood, Flesh Sacrifice) ou usando a habilidade de um cadáver inchado na frente do totem.",
+        "Crie uma superfície de sangue normal, causando dano de vitalidade usando dano físico a qualquer personagem não-morto-vivo (ataque físico básico contra alvo sem armadura, ataque perfurante, sacrifício de carne, teletransporte de esquilo próximo)",
+        "Esteja preparado; assim que você acender o totem final, quatro desafiantes aparecerão e iniciarão o combate com você. Cada desafiante (Inverno, Verão, Outono, Primavera) tem imunidade ao elemento correspondente e é bastante forte se você estiver no mesmo nível que eles. Eles estão no nível 14. Derrote todos eles e o braseiro falará com você, parabenizando-o pela vitória e gerando um baú, junto com um coração de fênix para ser levado. A missão está concluída neste ponto."
+      ],
+      "tips": [
+        "Feitiço, Summon Fire Slug (Essencialista's Ring) também pode ser usado para ativar a estátua de Summer já que possui o feitiço Laser Ray.",
+        "Criar uma poça de sangue para ativar a estátua da Primavera também é uma possibilidade. Você pode fazer isso esfaqueando um companheiro perto da estátua.",
+        "Você precisa de 1 ponto em Polymorph e 1 ponto em Aerotheurge para usar Vaporize.",
+        "Uma superfície de sangue para Spring pode ser gerada se você fizer um personagem elfo comer partes do corpo próximo à estátua, evitando a necessidade de esfaquear a si mesmo ou a seus amigos.",
+        "Se você teletransportar um membro do grupo durante uma conversa com o braseiro, os inimigos aparecerão, mas perderão todos os buffs, tornando a luta consideravelmente mais fácil."
+      ]
+    },
+    "all-in-the-family": {
+      "summary": "\"All In The Family é uma missão em Divinity: Original Sin 2\" .",
+      "objectives": [
+        "Encontre o primeiro artefato.",
+        "Encontre o segundo artefato Artefato.",
+        "Leve os dois artefatos para Tarquin"
+      ],
+      "steps": [
+        "No portão de Jardim de Pedra em Costa do Ceifador, Tarquin pede que você investigue uma cripta de família e recupere algo para ele. Você pode obter a chave de uma fonte petrificada, Qanna, encontrada na cripta guardada pelo cão de caça (a cripta fica perto e diretamente ao norte da cripta da família e é flanqueada por duas estátuas de cavaleiros). Lance Armor of Frost ou Abençoar nela dentro da cripta para depetrificá-la e ela falará com você. Se você lutar com ela, ela gerará lacaios mortos-vivos, mas mate-a e eles desaparecerão, então apenas concentre-se nela. Observe que ela PODE ser danificada (e até morta) enquanto estiver petrificada. Então, se você quiser falar com ela, você pode deixá-la com um pouco de saúde, conversar e depois despetrificá-la. A Presa de um único atirador irá ignorar a armadura e provavelmente matá-la.",
+        "Em seguida, vá para a cripta da família e abra a porta. Na primeira sala da cripta da família, existem dois botões na parede, você precisa se aproximar para encontrá-los. Pressione estes botões para abrir o portão de pedra.",
+        "Lance Visão Espiritual (Aprendido em Powerful Awakening), você verá três alavancas na parede da segunda sala com o sarcófago. Faça com que um membro do grupo fique na placa de pressão na terceira sala e pressione as alavancas (meio-esquerda-direita) para revelar uma escotilha secreta. Se você já tocou nas alavancas desde que pisou na placa, em alguma outra ordem, então você precisa “reiniciar” a alavanca do meio. Puxe a alavanca do meio até que a água saia, depois vá para a esquerda e depois para a direita.",
+        "Há um tesouro sob aquela escotilha, use seu personagem com maior amuleto da sorte para saqueá-lo. O artefato está no sarcófago, se seu personagem for um lagarto, ele reconhecerá a linguagem dos demônios.",
+        "Quando você tentar sair da tumba ou saquear o sarcófago, todos os sentinelas de argila irão reviver e atacar você. A luta pode ser evitada viajando rapidamente até o waypoint Jardim de Pedra.",
+        "Reporte-se a Tarquin, ele lhe dirá que as outras peças do artefato estão na Ilha Bloodmoon.",
+        "Quando você viaja para a Ilha Bloodmoon, você pode encontrar uma escotilha no canto nordeste (rotulada como \"Arquivos\" se visitada antes). Você precisará de 22 Raciocínio para localizá-lo enterrado. Você pode usar Peace of Mind para aumentar seu raciocínio. Observe que o aumento de Raciocínio concedido é escalonado com base no seu nível.",
+        "Dentro do cofre está a outra metade do artefato.",
+        "Dentro há outro teste de inteligência na forma de uma porta que parece uma parede. O fantasma dentro desta sala não tem nada a ver com o acesso.",
+        "Quando você tiver as duas metades do artefato, fale com Tarquin. (Às vezes ele não está no portão de Jardim de Pedra, você pode encontrá-lo em The Dama Vingadora, perto do barco. Se você viajar para The Dama Vingadora por waypoint, ele estará bem ao seu lado.)",
+        "Se você der as peças a Tarquin, ele irá consertá-las no ATO IV (The Arx), é sem dúvida a melhor arma de duas mãos do jogo. (Infelizmente, apenas 1 durabilidade) NOTA: Dar as peças a Tarquin não bloqueia a opção de troca com ele, simplesmente inicie a conversa e clique no ícone de troca (DE)."
+      ],
+      "tips": [
+        "Concentre-se em matar os dois Clay Sentinals no topo da escada (um de cada lado do sarcófago) para evitar que eles reanimem os Clay Sentinals já mortos.",
+        "Se Tarquin estiver faltando para você, uma solução possível é viajar até o ponto de referência The Dama Vingadora, pegar o barco a remo até a costa e, em seguida, pegar o barco a remo de volta para The Dama Vingadora. Tarquin deveria estar próximo ao barco a remo neste momento.",
+        "Se Tarquin não aparecer no cemitério, você pode ter jogado muito à frente em Costa do Ceifador. Tente carregar um save logo após chegar na área e siga direto para o cemitério através da Paladin Bridgehead. Você pode pegar a missão e continuar onde quiser.",
+        "Você pode usar outros itens de prata (Vidro Prateado) para produzir o Eixo da Alavanca de Prata na Forja Antiga na Ilha da Lua Sangrenta.",
+        "Há um baú brilhante dentro da cripta onde você obtém a segunda peça do artefato, “lâmina incomum”. Certifique-se de abrir o lockpick (requer Thievery nível 4) e depois abri-lo, ele contém a Pirâmide Teletransportadora verde!",
+        "Logo atrás do baú brilhante, há um baú escondido na fenda entre a ponte destruída e o chão abaixo dela. Você pode usar o teletransporte para vê-lo brilhando em amarelo. Você precisa de um certo ângulo para alcançá-lo com o teletransporte ou pode usar o Apportation .",
+        "Os saqueadores petrificados ao redor de Qanna podem ser atacados e mortos por aproximadamente 3,9 mil XP cada. Remover sua petrificação não recompensa nenhuma experiência."
+      ]
+    },
+    "an-existential-crisis": {
+      "summary": "Uma crise existencial é uma missão em Divinity: Original Sin 2. Ao desenterrar o cadáver de Crispin, um autoproclamado filósofo, ele desafia você para uma batalha de inteligência. Você pode vencer?",
+      "objectives": [
+        "Desenterre o túmulo de Crispin.",
+        "Prepare-se para responder às suas perguntas.",
+        "Derrote-o em uma batalha de inteligência."
+      ],
+      "steps": [
+        "Em Jardim de Pedra, você ouvirá uma voz pedindo ajuda (coordenadas: X:625, Y:153). Ele implora que você o desenterre. Concorde em fazer isso.",
+        "Depois de desenterrá-lo, um esqueleto chamado Crispin aparecerá, alegando ser um filósofo, e desafiará você para um duelo de inteligência. Neste ponto, se o personagem que está falando com ele não for um Morto-Vivo, você precisará fazer alguma preparação para vencer. Caso contrário, sinta-se à vontade para enfrentá-lo na batalha imediatamente.",
+        "Ele terá três perguntas. Responder qualquer pergunta incorretamente resultará na morte instantânea do seu personagem (ele ainda fará 3 perguntas, mas você perderá no final). A maneira mais comum de vencer para personagens não-mortos-vivos é ler A Essência da Existência, Volume Um, Volume Dois e Volume Três para derrotá-lo.",
+        "Em vez de coletar os livros para obter as respostas, as dúvidas de Crispin podem ser resolvidas com as seguintes tags:",
+        "Morto-vivo, Bufao ou Bárbaro.",
+        "Morto-vivo, místico ou fora da lei.",
+        "Morto-vivo, Erudito ou Vilão.",
+        "Aviso: Cada personagem só tem uma chance, então, a menos que você tenha um personagem morto-vivo, não continue tentando cegamente. Continue com a missão abaixo para encontrar as soluções, caso contrário será impossível completá-la.",
+        "Dica: você precisará realmente ler os livros e fazer algumas anotações, pois não há opções de diálogo claramente definidas que aparecem após a leitura. Se você leu todos os três livros, as respostas geralmente devem se tornar a Opção 3 para cada pergunta, supondo que você não tenha nenhuma tag específica.",
+        "Você pode encontrar todos os 3 tomos na mansão de Ryker, conforme detalhado na imagem abaixo. O Volume 1 é encontrado onde Ryker está, em seu escritório. O volume 2 encontra-se na sala do piso inferior. Por fim, o Volume 3 encontra-se no 2º andar, em seu quarto. Observe que pegar os livros é considerado roubo, e para entrar no quarto do 2º andar será necessário arrombar a fechadura."
+      ],
+      "tips": [
+        "Fane, como um morto-vivo, pode responder todas as perguntas corretamente se você não conseguir encontrar os livros.",
+        "Lohse pode responder às perguntas 1 (Bufao) e 2 (Mystic), mas para a terceira pergunta você ainda precisará do livro \"The Essence of Existence, Volume Three\". Está ao lado da cama em um quarto com um gato e um cachorro no primeiro andar da casa de Ryker. Veja a imagem acima para detalhes. Da mesma forma, Sebille pode responder às questões 2 (Fora da Lei) e 3 (Estudioso), exigindo que você apenas leia \"A Essência da Existência, Volume Um\".",
+        "Além disso, um personagem com a etiqueta Vilão também pode responder à terceira pergunta sem ler o terceiro livro. Se Lohse ganhou a etiqueta Vilão, ela será capaz de responder corretamente a todas as 3 perguntas sem ler nenhum livro."
+      ]
+    },
+    "heroes-rest": {
+      "summary": "\"Descanso dos Heróis é uma missão em Divinity: Original Sin 2\" .",
+      "objectives": [
+        "Descubra todos os objetos de valor deixados pelos antigos heróis de Floresta Flutuante."
+      ],
+      "steps": [
+        "Ao sul do Jardim de Pedra Waypoint, há quatro caixões de heróis, examine-os e você aprenderá a localização de seus objetos de valor. Mas se você examinar todos os quatro, esses heróis surgirão como mortos-vivos e atacarão você.",
+        "Viaje até os locais marcados e encontre o equipamento do herói, esta missão está completa. Você precisará de muita inteligência para localizar o tesouro enterrado. 17 é o suficiente.",
+        "X: 651 Y: 200",
+        "(X:731 Y:50)",
+        "(X:565 Y:461)",
+        "(X:458 Y:396)"
+      ],
+      "tips": [
+        "Mate-os um de cada vez, pois eles ressuscitarão em uma forma mais poderosa quando você matá-los individualmente pela primeira vez.",
+        "Objetos de valor enterrados de Vydia: X:729 Y:53 – Capacete exclusivo: Elmo de Visha",
+        "Objetos de valor enterrados de Bromley: X:458 Y:394 – Luvas exclusivas: Favor de Justinia",
+        "Objetos de valor enterrados de Halla: X562 Y:458 - Cinto exclusivo: Fita brilhante de Halla",
+        "Objetos de valor enterrados de Garrick: X: 651 Y:200 - Botas exclusivas: Passos piscantes"
+      ]
+    },
+    "opposites-attract": {
+      "summary": "Os opostos se atraem é uma missão em Divinity: Original Sin 2. Ele pode ser adquirido falando com Betty the Turtle no Ryker's Rest Cellar. Ele rende 7725 XP.",
+      "objectives": [
+        "Atraia Rory, o Rato, até Betty, a Tartaruga, para que ela possa confessar seu amor por ele."
+      ],
+      "steps": [
+        "No porão da mansão de Ryker, há um rato e uma tartaruga.",
+        "Se você tem talento como Amigo dos Animais, aprenderá que a tartaruga está apaixonada pelo rato.",
+        "Você pode usar alimentos para atrair o rato até a tartaruga (acertar e errar). Ou você pode usar Nether Swap para teletransportar a tartaruga até o rato (ou vice-versa) e quando eles tiverem corações girando acima deles, você poderá falar com a tartaruga e terminar a missão. Não use o Teleporte para fazer isso, pois o dano da queda pode matar a tartaruga (e definitivamente matar o rato), falhando na missão."
+      ],
+      "tips": [
+        "Depois de terminar a missão Uma oferta generosa, você pode pegar frutas na sala de jantar da mansão de Ryker para usar nesta missão, caso não tenha trazido frutas ou queijo com você.",
+        "Depois de completar a missão, você pode matar a tartaruga Betty por 13450xp, mas matar o rato Rory não lhe dá nada além de fazer Betty chorar."
+      ]
+    },
+    "popularity-contest": {
+      "summary": "O concurso de popularidade é uma missão em Divinity: Original Sin 2. Dot e Cottontail querem que você decida qual deles era mais amado por seu mestre recentemente falecido.",
+      "objectives": [
+        "Encontre Dot e Cottontail lá em cima, no descanso de Ryker.",
+        "Ajude-os a resolver sua discussão."
+      ],
+      "steps": [
+        "Possível bug: Atualmente, conversar com eles não iniciará a missão e criará uma entrada no diário. Felizmente, você ainda receberá a experiência e a respectiva recompensa. Não se sabe se isso é um bug ou foi removido intencionalmente para se tornar um evento comum.",
+        "Ryker's Rest no andar de cima, você encontrará dois animais de estimação, Dot e Cottontail, discutindo entre si sobre quem seu falecido mestre amava mais. Para entrar nesta sala, você deve roubar a pintura do lado de fora da porta, que deixará cair uma chave que a destranca. Para desviar rapidamente a atenção dos servos, basta ir atrás deles e conversar com eles. Eles vão se virar e não voltar para olhar para você roubando.",
+        "Tanto Dot quanto Cottontail vão querer que você fique do lado deles e convença o outro de que eles são os mais amados. Se você tiver alta Persuasão, esta missão pode ser resolvida com uma simples verificação de diálogo para qualquer uma das opções. Se você não tiver alta Persuasão, procure a coleira de Dot no porão do Ryker's Rest ou pegue a bola de brinquedo de Cottontail bem ao lado dela para convencê-los (pegar a bola não contará como roubo, mesmo que pareça vermelha).",
+        "Você precisará da coleira de Dot se quiser ficar do lado do gato, ou da bola de Cottontail se quiser ficar do lado do cachorro. Aviso: Se você tentar dizer a eles que o mestre deles ama os dois, nada acontecerá e você não conseguirá progredir na missão, a menos que outro personagem com Amigo dos Animais reinicie a conversa.",
+        "Nota: Não se preocupe em ficar do lado de Dot. A escotilha que ele revela será considerada uma entrada furtiva, o que é quase impossível com Ryker em sua mesa. Além disso, se você simplesmente falar com Ryker e aceitar sua missão e depois sair da área, ele lhe dará acesso à escotilha de qualquer maneira, tornando isso completamente inútil. Pegue o Diamante."
+      ],
+      "tips": []
+    },
+    "speaking-in-forked-tongues": {
+      "summary": "Falar em línguas bifurcadas é uma missão em Divinity: Original Sin 2. Fale com o baú em chamas no cemitério de Jardim de Pedra e encontre uma maneira de abri-lo.",
+      "objectives": [
+        "Mova o baú do fogo.",
+        "Fale com o peito.",
+        "Encontre a senha.",
+        "Abra o baú."
+      ],
+      "steps": [
+        "Em Jardim de Pedra, você pode encontrar um baú de lagarto entre duas estátuas que cospem fogo. Afaste-o da chama para poder falar com ele.",
+        "Deixe um lagarto falar com ele (o Príncipe Vermelho servirá) e você aprenderá que é necessária uma senha para abrir. A senha pode ser aprendida com a salamandra na mansão de Ryker, mas deve ser um personagem lagarto com o talento Amigo dos Animais e a etiqueta “Scholar”. A Máscara do Metamorfo de Fane NÃO pode ser usada neste caso (isso foi corrigido). Você precisa do Príncipe Vermelho especificamente. Com habilidade de persuasão suficiente, você também pode passar em um teste de fala para abrir o baú para você. Porém, encontrar a senha da salamandra fornece 9650XP.",
+        "Alternativamente, a máscara de Fane pode ser usada por um personagem com persuasão alta o suficiente para se transformar em um lagarto, tentar argumentar com o baú e convencê-lo a abrir. 3875 XP.",
+        "Alternativamente, use um Elfo ou Máscara do Metamorfo para se transformar em um Elfo e comer a perna desencarnada do Cônsul Zur para aprender suas memórias da música/senha. Ele está localizado no porão de Ryker, embaixo de uma pilha de partes de corpos. Abrir o baú concederá 3875XP e completará a missão.",
+        "Alternativamente, você pode destruir o baú atacando-o. Isso concederá menos experiência, mas encerrará a missão com a observação “abrimos o baú”.",
+        "Aviso: Se você arrombar o baú antes de receber a missão, você não poderá mais falar com o baú e terminar a missão normalmente, mas poderá destruir o baú para forçar o fechamento da missão."
+      ],
+      "tips": [
+        "Teleporte o baú para fora das chamas",
+        "Um Lizard Scholar pode persuadir o baú a abrir. Fane e Sebille podem fazer isso usando o rosto de um lagarto. Teste de persuasão: 3.",
+        "Quebrá-lo obtém o saque, mas não resolve a missão, nobre lagarto com petpal não se qualifica para obter a senha.",
+        "Um elfo estudioso pode aprender uma música com o coveiro, que pode abrir o baú (?)",
+        "A perna do Cônsul Zur pode ser encontrada no porão de Ryker, comê-la lhe ensinará a música/senha. A perna pode ser encontrada na mesa em X:596 Y:787, certifique-se de usar alt para ver se é a parte correta do corpo e se está podre ou não. (para ser verificado para mim, estava embaixo da mesa em X:585 Y:782)"
+      ]
+    },
+    "stranger-in-a-strange-land": {
+      "summary": "Estranho em uma terra estranha é uma missão em Divinity: Original Sin 2. Uma breve descrição vai aqui.",
+      "objectives": [
+        "Fale com o fantasma lagarto.",
+        "Jogue seus restos mortais no fogo.",
+        "Fale com o fantasma lagarto."
+      ],
+      "steps": [
+        "Lance Visão Espiritual no Jardim de Pedra Waypoint e você verá um fantasma Lizard próximo. Ele pedirá que você desenterre seus restos mortais e queime-os no fogo eterno. Há um monte em frente a uma lápide bem ao lado do espírito. Desenterre seus restos mortais e colete uma Perna de Lagarto Desincorporada.",
+        "Se você comer a perna como um elfo, você ganhará as memórias dele, mas ele irá amaldiçoá-lo e a missão terminará.",
+        "Em vez disso, encontre as duas estátuas de cabeça de dragão cuspindo fogo no cemitério (X:591 Y:103). Basta jogar os restos da Perna do Lagarto Desencarnada no fogo e o fantasma do lagarto aparecerá, obrigado, e lhe dará uma recompensa e 5.800 de experiência (7.725 na edição clássica)."
+      ],
+      "tips": []
+    },
+    "the-reluctant-servants": {
+      "summary": "Os Servos Relutantes são uma Missão em Divinity: Original Sin 2.",
+      "objectives": [
+        "Mate Ryker"
+      ],
+      "steps": [
+        "Em Jardim de Pedra você encontrará o coveiro Farimah vagando por aí. Ela implora que você mate Ryker, mas apenas se você ainda não falou com ele.",
+        "(Escotilha para sua câmara)",
+        "Ryker pode lhe dar duas missões: The Midnight Oil e A Generous Offer, então você pode querer fazer essas missões primeiro.",
+        "Depois de matar Ryker em sua câmara privada, reporte-se a Farimah. (você pode matá-lo depois de completar A Generous Offer, para maximizar seu ganho.)"
+      ],
+      "tips": [
+        "(Bug?) Fale com Gravekeeper Farimah antes de falar com Ryker, ou você não conseguirá pegar a missão.",
+        "Se você decidir cultivar os servos mascarados para obter experiência, isso pode desencadear verificações de persuasão de Farimah em membros aleatórios do grupo por assassinato. Matá-la antes de Ryker encerrará esta missão.",
+        "???"
+      ]
+    },
+    "almiras-request": {
+      "summary": "O Pedido de Almira é uma Missão em Divinity: Original Sin 2. Almira missão uma tábua para libertá-la do juramento ao Deus Rei. Você vai ajudá-la?",
+      "objectives": [
+        "Encontre o tablet nas profundezas das cavernas Pocos Negros.",
+        "Leve-o de volta para Almira."
+      ],
+      "steps": [
+        "Depois de terminar a missão, \" Amantes Improváveis ​​\", Almira pedirá que você continue ajudando-a, desta vez para trazer para ela um certo tablet nas profundezas dos Pocos Negros.",
+        "Depois de entrar nas cavernas Blackpit e seguir para o templo onde o chefe \"The Eternal Aetera\" está localizado, procure nos dois baús próximos ao sarcófago e você encontrará o tablet. Esta antiga tabuinha é a mesma procurada por Ryker. Você pode simplesmente entregá-lo a Ryker primeiro, deixá-lo traí-lo, depois retirá-lo de seu cadáver e ainda entregá-lo a Almira. Alternativamente, você pode entregá-lo a Almira e depois roubá-lo dela (ela estará no Dama Vingadora).",
+        "Ler a Tábua de Pedra Antiga lhe dará conhecimento da receita \"Quebrador de Juramentos\" e, para elaborá-la, você precisará da tábua como um dos componentes. Atualmente há um bug onde se você der o tablet para Almira, ele às vezes não é removido do seu inventário, dando a você a oportunidade de criar o Swornbreaker e completar esta missão ao mesmo tempo.",
+        "Mesmo assim, para finalizar a missão, entregue o tablet para Almira e ela te recompensará com um anel chamado “The Ravisher”, além de 51.900XP. Este anel concede a habilidade \"Dominate Mind\". A missão está concluída neste ponto."
+      ],
+      "tips": []
+    },
+    "a-generous-offer": {
+      "summary": "Uma oferta generosa é uma missão em Divinity: Original Sin 2.",
+      "objectives": [
+        "Fale com Ryker sobre como encontrar uma misteriosa placa de pedra nas minas Blackpit.",
+        "Viaje para Pocos Negros e siga para o canto sudeste, próximo ao litoral.",
+        "Derrote a intendente Anna para acessar as minas.",
+        "Derrote os Mestres na oficina e ganhe acesso ao Templo Antigo.",
+        "Resolva o quebra-cabeça e saqueie a tábua de pedra.",
+        "Volte para Ryker para dar a ele o tablet e adquirir um slot de ponto de fonte adicional (ou um livro de habilidades se você já tiver 3 slots desbloqueados), resistir e matá-lo, ou ambos."
+      ],
+      "steps": [
+        "Nota: Esta missão é paralela à missão O Pedido de Almira e também aos Servos Relutantes. Tanto Almira quanto Ryker vão querer que você encontre o mesmo tablet. Para completar ambos com segurança, ofereça primeiro o tablet a Almira. Na verdade, ela não vai tirar o tablet de você. (Este foi um bug que já foi corrigido. Se você estiver disposto a matar Ryker, ainda é possível obter as recompensas de ambas as missões: vá até Ryker com o tablet e faça com que ele cumpra sua parte do acordo primeiro (para que você receba a recompensa de um ponto de origem ou de um livro de habilidades). Em seguida, recuse-se a dar o tablet a ele. Ele irá atacá-lo, mas você ainda manterá o tablet para dar a Almira.) Você também pode completar ambas as missões completando primeiro o Pedido de Almira, furtando carteiras. tirando o tablet dela e depois entregando-o a Ryker para esta missão.",
+        "Em uma mansão em Jardim de Pedra, Ryker pede que você recupere um tablet especial para ele, em troca ele lhe ensinará o caminho da fonte. O tablet está localizado dentro das cavernas Pocos Negros.",
+        "No quarto de Roost (na serraria), você encontra um contrato, sugerindo que Ryker é um assassino do Lobo Solitário e encarregado de matar todos os Escolhido dos Deuses que encontrar.",
+        "Viaje para Pocos Negros, no sudeste de Costa do Ceifador, onde há magísteres guardando um portão que impede você de futuras explorações. Se Reimond lhe der autoridade para ajudar os magísteres, você poderá passar aqui sem violência. Caso contrário, você terá que persuadir os magísteres a deixá-lo passar ou lutar para abrir caminho.",
+        "Dentro do portão, você verá um Mestre branco interrogando um sourcerer (aprendiz de Hannag, um NPC da missão On the Ropes). Você pode optar por pular esta intervenção agora, pois a luta acabará levando ao aparecimento de grandes ondas de Criaturas do Vazio de óleo e de fogo.",
+        "Do outro lado do porto, a Intendente Anna está guardando a mina Blackpit. Derrote-a para entrar naquela mina.",
+        "Como a mina está cheia de armadilhas e oleodutos, você pode usar caixas para bloquear o oleoduto e desarmar os canos. Ou você pode usar Teletransporte ou Abrir Suas Asas para passar. (Se você tiver uma pirâmide de teletransporte, você pode deixar um de seus companheiros passar primeiro e depois teletransportar o resto para ele)",
+        "No fundo, há um Shrieker guardando o waypoint. Use a habilidade Purge ou Essência Vampirism para destruí-lo.",
+        "Nota: Se você mantiver a varinha de purga que adquiriu em Fort Joy, poderá usá-la agora para matar o gritador. Caso contrário, você precisa dominar a fonte e completar o ritual em Powerful Awakening para aprender a habilidade Essência Vampirism. (Existem cerca de 8 maneiras de adquirir o segundo ponto de fonte, você pode completar o ritual depois de terminar um deles. O Vampirismo de Essência tem um alcance muito curto, você pode precisar usar seus companheiros de equipe para distraí-los ou se esgueirar por trás do Shrieker.)",
+        "Seguindo em frente, você verá alguns Criaturas do Vazio lutando contra magísteres no local da escavação. Derrote os Criaturas do Vazio, então você poderá persuadir os Mestres (se sobrar algum deles) que você está apenas de passagem, ou você terá que matar os Mestres também. No corpo de um dos mestres, você encontrará a chave de um quarto próximo. Dentro da sala há uma porta de pedra escondida, você precisa chegar bem perto para descobri-la. Atrás da porta de pedra, há um estranho dispositivo que ensina como criar uma Máscara do Metamorfo, ao custo de 1 Ponto de Essência.",
+        "Saia do local da escavação e siga para a oficina. Veja The Midnight Oil para saber como proceder pela próxima área e até o sarcófago - próximo a ele há dois baús, um dos quais conterá o item solicitado por Ryker. Tocar no sarcófago eventualmente leva a uma luta difícil com o Eterno Aetera (nível recomendado 13+). Você sempre pode retornar ao Templo Antigo mais tarde para abrir o sarcófago se quiser terminar a missão de Ryker primeiro.",
+        "Volte para a mansão de Ryker e vá para sua câmara privada pela escotilha na imagem. Antes de falar com Ryker, salve.",
+        "Aviso: Ryker retirará seu esquema do Swornbreaker se você simplesmente entregar o tablet a ele, o que pode causar problemas mais tarde com a receita do Swornbreaker. Para evitar isso, diga a Ryker para cumprir sua parte no acordo primeiro. Ele realizará o ritual para lhe dar mais Essência e iniciará a luta inevitável sem tirar o seu Esquema. Você ainda receberá a mesma recompensa de missão e experiência dessa forma.",
+        "Edição Definitiva: Quase todas as opções de diálogo resultam em você lutar contra Ryker e completar a missão mantendo o tablet.",
+        "Você descobriu sobre a “promessa” dele e então insiste que ele lhe conte. Observe que esta opção está disponível após você completar a missão The Weaver.",
+        "Você sabe sobre o contrato que está em sua cabeça e, depois que ele rejeita a reclamação, diga a ele que ele não é confiável.",
+        "Mostrar-lhe primeiro o tablet ou dizer-lhe para cumprir a sua parte no acordo. Qualquer escolha fará com que ele lhe ensine o caminho da fonte, então interrompa o ritual e rejeite seu ensinamento, sobre o qual ele disse que cumpriu seu acordo, mas há outra tarefa que ele precisa cumprir.",
+        "deixe-o terminar e depois traia-o dizendo que você não tinha intenção de dar o comprimido a ele.",
+        "deixe-o terminar, ganhe o ponto de origem ou livro e uma recompensa. Em seguida, pergunte o que mais ele precisa ou diga adeus. Qualquer escolha o levará a trair você.",
+        "Depois de matar Ryker, volte para fora e procure Gravekeeper Farimah para completar sua missão também (The Reluctant Servants) para obter uma recompensa bônus."
+      ],
+      "tips": [
+        "Como esta missão é paralela a The Midnight Oil e On the Ropes, é útil primeiro falar com Hannag e aprender sobre sua aluna, Gwydian, antes de entrar na área de Pocos Negros. Todas as três missões podem ser concluídas juntas se você estiver no nível 13-14.",
+        "Se você matar Ryker, seus servos morrerão com ele também.",
+        "Lançar visão espiritual durante a luta com Ryker permitirá que você veja as almas de seus guarda-costas, permitindo que você os mate instantaneamente usando Essência Vampirism.",
+        "A porta no início desta área que não tem fechadura pode ser aberta por uma alavanca à esquerda do espelho que está perto de Ryker (o espelho está na parede à direita de onde Ryker aparece no porão).",
+        "Para tornar a batalha contra \"O Eterno\" mais fácil, solte um de seus personagens e desça para abrir o sarcófago enquanto o resto do seu grupo permanece acima, então teletransporte seu personagem separado quando o diálogo ocorrer para obter igualdade de condições com ela."
+      ]
+    },
+    "dark-dealings-in-the-blackpits": {
+      "summary": "Negócios Obscuros nos Poços Negros é uma missão em Divinity: Original Sin 2. O Paladino Thom pede que você investigue os negócios obscuros nos Pocos Negros. O que você encontrará?",
+      "objectives": [
+        "Visite Paladin Thom e pergunte como você pode ajudar.",
+        "Investigue a região de Pocos Negros para descobrir os motivos dos Magísteres Brancos.",
+        "Encontre um Mestre Branco, Jonathan (opcional).",
+        "Aproxime-se das docas.",
+        "Salve os prisioneiros do Anel Negro de serem executados pelos Mestres (opcional).",
+        "Encontre evidências do que os Magísteres Brancos têm feito no local da escavação.",
+        "Envie uma coruja de guerra para os Paladinos.",
+        "Ajude os Paladinos a sobreviver à emboscada.",
+        "Fale com o Paladino Thom e receba sua recompensa."
+      ],
+      "steps": [
+        "No Paladin Bridgehead Waypoint, o Paladin Thom Hardwin pedirá que você investigue os magísteres brancos em Pocos Negros.",
+        "Viaje para Pocos Negros e passe pela estrutura de madeira onde a missão \"On the Ropes\" está localizada. Aproxime-se do porto e você verá dois gritos. Você pode usar a varinha de purga para se livrar deles ou usar o vampirismo de origem, que é aprendido na missão Despertar Poderoso. Tenha cuidado para não se aproximar pela frente; teletransportar-se atrás deles e depois se aproximar furtivamente para usar a habilidade neles funciona bem. Alternativamente, você também pode correr pela porta dos fundos e teletransportar cada prisioneiro do Black Ring para um local seguro e, em seguida, enfrentar os magísteres em combate.",
+        "De qualquer forma, entre no porto e você verá que Mestre Reimond e Mestre Vorrh estão no porto, planejando acabar com os membros do Black Ring. Quando falados, eles iniciarão o combate, então esteja preparado (ambos os magísteres estão no nível 16). Reimond também tentará fugir quando estiver com pouca saúde. Mate todos eles; Reimond e Vorrh concederão 40.125XP cada, os dois observadores silenciosos concederão 20.775XP cada e os dois cães de origem concederão 2700XP cada. Matar Vorrh também libertará os membros do Black Ring de suas algemas durante a luta, que ajudarão seu grupo. Assim que a luta terminar, você ganhará mais 26.200XP (20.775XP se estiver no patch de XP redimensionado). O total geral de XP ganho é, portanto, 153.400XP (147.975XP no patch redimensionado de XP).",
+        "Depois que os magísteres forem derrotados, você poderá saquear o local e ler as notas e cartas para saber o que aconteceu aqui. Você também pode usar a Visão Espiritual e falar com os espíritos, ou deixar um elfo comer os cadáveres. Acima de tudo, se os prisioneiros do Black Ring sobreviveram, você pode conversar com eles para obter algumas informações. Nikor, um dos sobreviventes do Anel Negro (se ele sobreviveu), irá atestar você quando você chegar a um dos acampamentos do Anel Negro mais tarde no Ato III, a Ilha Sem Nome (para evitar uma briga com o acampamento, a persuasão também funciona). Você também pode matar os prisioneiros por 3.750 XP cada. Do outro lado do porto, você pode encontrar a Intendente Anna guardando a entrada da mina de Blackpit.",
+        "Agora, use o apito da coruja de guerra e envie uma mensagem ao Paladino Thom. Você ganhará facilmente 18.700XP (7500XP no patch redimensionado do XP).",
+        "Depois de retornar ao Paladin Checkpoint, você encontrará os paladinos emboscados por um bando de Shadowcloaks. Mate todos eles. Você receberá 14.450XP por Shadowcloak Spellweaver (há 2) e 7225XP para cada um dos restantes Shadowcloaks (há 4). Isso soma um total de 57.800XP.",
+        "Você também encontrará as sentinelas Paladin Nesta, Paladin Johnne e Paladin Lora mortas, infelizmente. Parece que os Shadowcloaks os mataram. Independentemente disso, fale com o Paladino Thom e você será recompensado com 11.225XP e ouro (dependendo da quantia que você solicitou pelos seus serviços no início). A missão agora está oficialmente concluída."
+      ],
+      "tips": []
+    },
+    "the-midnight-oil": {
+      "summary": "O Óleo da Meia-Noite é uma Missão em Divinity: Original Sin 2. Pode ser iniciado conversando com Ryker ou entrando na parte Oficina do Templo Antigo. É altamente relevante para a missão pessoal de Fane.",
+      "objectives": [
+        "Investigue a área de Pocos Negros",
+        "Recupere a tábua de Anathema"
+      ],
+      "steps": [
+        "Em uma mansão em Jardim de Pedra, Ryker pede que você recupere algo para ele – em troca, ele lhe ensinará o caminho da fonte.",
+        "Viaje para o local de escavação de Pocos Negros, do outro lado do porto. Se você ainda não fez On the Ropes, a intendente Anna está guardando a mina Blackpit. Derrote-a para entrar.",
+        "A mina está cheia de armadilhas e oleodutos. Você pode usar caixas para bloquear o cano de óleo e desarmar os canos, ou pode usar várias habilidades de teletransporte ou Spread Your Wings para passar. Se você tiver pelo menos 2 pirâmides de teletransporte, você pode deixar um de seus companheiros passar primeiro e depois teletransportar o resto para eles.",
+        "No fundo, há um Shrieker guardando o waypoint. Use a habilidade Essência Vampirism para destruí-lo. Há um cadáver em uma ponte quebrada próxima, se você se teletransportar para lá, poderá pegar um bilhete e uma chave.",
+        "NOTA: Se você guardou a varinha de purga que adquiriu em Fort Joy, você pode usá-la agora para matar o Shrieker. Caso contrário, você precisa dominar a fonte e completar o ritual em Powerful Awakening para aprender a habilidade Essência Vampirism.",
+        "Seguindo em frente, você verá alguns mestres lutadores Criaturas do Vazio no local da escavação. Derrote o Criaturas do Vazio ao lado deles. Então, você pode persuadir os magísteres (se sobrar algum deles) de que você está apenas de passagem, ou terá que matar os magísteres também. Em um dos corpos dos mestres você encontrará a chave de um quarto próximo. Dentro da sala há uma porta de pedra escondida, você precisa chegar bem perto para descobri-la. Atrás da porta de pedra, há um dispositivo estranho que ensina como criar uma máscara de metamorfo ao custo de 1 Ponto de Essência. Se você já conhecia essa receita e Fane está na sua festa, ele comentará que essa descoberta é “decepcionante”.",
+        "Saia do local de escavação e prossiga para a oficina (extremo leste do mapa). Um grupo de magísteres está aqui - você precisa derrotá-los e destruir o portão em ruínas para abrir o caminho para o Templo Antigo. Empilhar os barris de petróleo e acendê-los para derrubar a parede causa muitos danos - certifique-se de estar a uma distância confortável, pois o petróleo se espalha bastante!",
+        "Interaja com o dispositivo de pirâmide invertida no Templo Antigo para obter mais informações sobre como resolver o quebra-cabeça para dissipar a barreira mágica no centro da sala. Existem sete santuários de sete deuses; você precisa ativá-los na ordem correta.",
+        "O enigma é o seguinte:",
+        "Nossos primeiros senhores bebês com poder brilhavam, nossos segundos nasceram em sangue que fluiu. Os jovens do nosso terceiro retornaram ao vento, os do nosso quarto, para as chamas brilhantes, encerraram-se. Os filhotes do nosso quinto lorde com mente foram abençoados, os do nosso sexto tinham força além dos demais. A ninhada do nosso sétimo se espalhou da terra ao vale, e assim nenhum rei se levantará novamente.",
+        "Há um esqueleto próximo à pirâmide com um livro que contém mais dicas sobre a ordem correta de ativação dos santuários. A solução do quebra-cabeça está abaixo (destaque com o cursor para revelar).",
+        "Amádia (Magia)",
+        "Tir-Cendelius (Sangue)",
+        "Duna (Ar)",
+        "Zorl-Stissa (Fogo)",
+        "Xantezza (Mente)",
+        "Vrogir (músculo)",
+        "Rhálico (Terra)",
+        "❗ NOTA: Esta parte de 'O Óleo da Meia-noite' está interligada com uma parte importante da missão pessoal de Fane. Antes de iniciar o encontro final, certifique-se de que ele esteja o mais próximo do sarcófago na sala principal, e seus outros personagens mais distantes da pirâmide que fornece o enigma, garantindo que ele fale primeiro com o Eterno. É altamente recomendável que você priorize a missão de Fane, pois ela oferece recompensas muito maiores, bem como duas conquistas possíveis.",
+        "Depois de resolver o quebra-cabeça, a barreira mágica será levantada e agora você poderá interagir com o sarcófago no centro. Um Eterno aparecerá e terá uma conversa interessante com seu deus (conforme canalizado por você). Derrote ela e seus perseguidores para completar a missão. Saqueie os baús próximos ao sarcófago para obter o tablet que Ryker solicitou para A Generous Offer - alternativamente, guarde-o para Almira's Request .",
+        "Você pode falar com Fane depois para ouvir sua opinião sobre o assunto."
+      ],
+      "tips": [
+        "Ter pelo menos um personagem nas bordas, em vez de no fosso, antes do início da luta, é útil. Lembre-se de que você pode mover os membros do seu grupo separando-os uns dos outros enquanto um personagem está falando com o Eterno. A luta não começará até que você termine a conversa."
+      ]
+    },
+    "no-way-out": {
+      "summary": "Sem Saída é uma missão em Divinity: Original Sin 2. Uma breve descrição vai aqui.",
+      "objectives": [
+        "Ajude os magísteres a expulsar Owin ou ajude Owin a se livrar dos magísteres"
+      ],
+      "steps": [
+        "Alguns Mestres estão usando bombas para tentar expulsar um homem (Owin) de sua casa (X:644 Y:142) em Pocos Negros. Eles afirmam que ele é um Essencialista que matou um de seus camaradas.",
+        "Você pode persuadir os mestres de que pode lidar com a situação. O homem pode ser encontrado em um porão, convença-o a sair e enfrentar os magísteres. (armado ou desarmado)",
+        "Esta missão pode acabar \"não resolvida\" se não for tratada de uma maneira particular, fazendo com que Owin nunca saia de seu porão e os Mestres também não saiam de cena. A entrada da missão também não será marcada como fechada. A seguir estão dois caminhos que você pode seguir para resolver a missão adequadamente. Há também um terceiro caminho “alternativo” que você pode seguir, que permite ajudar Owin sem tornar hostis todos os Mestres em Pocos Negros. Este terceiro caminho também pode ajudar se você se encontrar em um dos estados \"não resolvidos\" em que a missão pode deixá-lo se você não seguir o Caminho 1 ou o Caminho 2.",
+        "Caminho 1: Ajudando Owin. Observe que este método resulta na luta contra os Mestres imediatamente fora da casa, mas fará com que o resto dos Mestres em Pocos Negros também se tornem hostis.",
+        "Convença os Mestres de que você pode lidar com a situação. (7.500XP)",
+        "Entre no porão e convença Owin a sair armado ou desarmado.",
+        "Volte para os Mestres e fique do lado de Owin.",
+        "Mate os Magísteres. (11.225 XP ou 7.500 XP por Mestre morto)",
+        "Fale com Owin. (7.500XP) ou “cortar a mão de Owin”, após pegar a espada, porque você estava “só curioso”. (11.225xP)",
+        "Caminho 2: Ajudando os Mestres.",
+        "Convença os Mestres de que você pode lidar com a situação. (7.500XP)",
+        "Entre no porão e convença Owin a sair armado ou desarmado.",
+        "Volte para os Mestres e fique do lado dos Mestres ou \"deixe-os em paz\".",
+        "Fale com os Magísteres. (11.225XP)",
+        "Caminho Alternativo: Ajudar Owin sem tornar hostis todos os Mestres em Pocos Negros.",
+        "Convença os Mestres de que você pode lidar com a situação. (7.500XP)",
+        "Vá para o porão e convença Owin a entregar a espada e sair quando for seguro (qualquer opção funcionará) [estudioso].",
+        "Reporte-se aos Mestres, embora eles não irão embora. (Às vezes os Mestres iniciarão uma conversa com um companheiro que não possui a espada. Para evitar isso, solte o personagem que possui a espada e deixe-o subir a escada para falar com os Mestres).",
+        "Use o furto de carteira para roubar um item de um dos Mestres.",
+        "Permita-se ser pego e permita a missão. Os Mestres se tornarão hostis e atacarão você.",
+        "Mate os Magísteres. (11.225 XP ou 7.500 XP por Mestre morto)",
+        "Fale com Owin. (7.500XP)"
+      ],
+      "tips": [
+        "Lutar contra os Mestres fora da casa de Owin fará com que todos os Mestres em Pocos Negros se tornem hostis e você não poderá participar de nenhum diálogo com eles. Use o caminho alternativo listado na seção passo a passo para evitar isso.",
+        "Os Mestres de Pocos Negros só serão hostis ao personagem que o líder Mestre falou quando Owin sair do porão. Isso significa que você pode deixar o companheiro afetado solto e vagar conversando com os outros magísteres. Desde que você não provoque brigas com o companheiro afetado. Se você passar na verificação do portão (usando o Mandado de Passagem), o companheiro poderá se juntar ao resto do grupo, os Mestres não serão mais hostis.",
+        "Outra alternativa é ficar na borda de Jardim de Pedra e teletransportar os Mestres até você para matá-los. Isso permite que Owin fique livre sem tornar todos os outros Mestre hostis.",
+        "Black Ring Blade: De Owin Anchoret nos Black Pits na casa em chamas que é atacada por Mestres."
+      ]
+    },
+    "on-the-ropes": {
+      "summary": "Contra as Cordas é uma missão em Divinity: Original Sin 2. Hannag pede que você encontre seu aprendiz em troca de ajudá-lo a dominar a fonte. Você será capaz de encontrar seu aprendiz?",
+      "objectives": [
+        "Fale com Hannag.",
+        "Viaje para Pocos Negros.",
+        "Gwydian grátis.",
+        "Reporte para Hannag. (Nota: os passos 1 e 4 são opcionais, a missão pode ser iniciada e concluída sem nunca falar com Hannag)."
+      ],
+      "steps": [
+        "Hannag, um lagarto Essência Master, lhe dará esta missão depois que você a salvar dos Mestres perto do waypoint Bosque do Claustro e concordar em ajudar seu aprendiz Gwydian, localizado em Pocos Negros, a sudeste. Se você completou a missão A Lei da Ordem em Floresta Flutuante, os Mestres em Pocos Negros não serão agressivos com você.",
+        "Nos Pocos Negros, haverá uma casa com um grupo de Mestres mantendo a família Crossley como refém e se preparando para executá-los. Ao abordá-los, você iniciará uma conversa em que será solicitado a combatê-los, convencê-los a não executá-los ou deixá-los executar a família.",
+        "Se você conseguir convencê-los a não matá-los (é necessária Persuasão 5), você ganhará alguma experiência antes de ser novamente solicitado a deixá-los andar ou lutar contra eles.",
+        "Se você optar por não convencê-los, mas combatê-los naquele momento, você ganhará a mesma quantidade de experiência e entrará em combate imediatamente.",
+        "Se você deixá-los executar a família, a missão ficará em aberto depois que a família morrer e os Mestres simplesmente irão embora.",
+        "De qualquer forma, os Mestres mais tarde nos Pocos Negros acabarão lutando com você de qualquer maneira, então não há sentido em deixá-los matar os Crossleys e ir embora. Basta lutar contra eles pela experiência extra.",
+        "Aviso: É recomendado teletransportar os Crossleys para uma área segura antes de iniciar uma conversa/luta, pois eles podem morrer facilmente no fogo cruzado.",
+        "Depois de escolher enfrentar esses Mestres, você receberá imediatamente alguma experiência e a luta começará. Depois que eles morrerem, liberte os cativos e fale com Idonia Crossley sobre Gwydian. Por falar nisso, um dos Magistrados terá um Mandado de Passagem em seu corpo, garantindo passagem gratuita para o resto da área (se você ainda não tiver um).",
+        "Aviso: Ir muito para o sul (ou teletransportar um inimigo naquela direção) durante esta luta fará com que mais Mestres venham em seu auxílio.",
+        "A partir daqui, você pode ir direto para os portões (e oferecer um Mandado de Passagem ou passar em um teste de fala para obter passagem) ou ir primeiro para a casa em chamas (recomendado).",
+        "Caminho Secreto: Embora não seja realmente necessário, você também pode entrar na casa trancada perto da serra de bancada (a chave da casa está no chão perto da serra) e viajar para o subsolo através da escotilha escondida dentro para passar pelos portões, ou você pode voltar para os portões de partida, escalar a torre de vigia próxima a ela e então se teletransportar para o penhasco, que também passa pelos portões.",
+        "Se você decidir ir primeiro para a casa em chamas, você iniciará a missão No Way Out. Certifique-se de convencer esses Mestres a deixar você intervir para ganhar experiência bônus. Completar esta missão aliando-se a Owin provavelmente fará com que os guardas no portão também se tornem hostis a você, se algum deles se aproximar muito dos porteiros.",
+        "(Lutar contra os Mestres é recomendado porque maximizará o ganho de experiência para esta missão e porque você terá que lutar contra todos os Mestres mais tarde de qualquer maneira.)",
+        "Depois de passar pelos portões, você verá Gwydian enforcado e sendo interrogado pelos Mestres. Se você não entrou em combate com os porteiros, os Mestres aqui não irão atacá-lo agora, dando-lhe algum tempo para se preparar. Caso contrário, eles irão atacá-lo imediatamente. Em qualquer caso, você deve libertá-lo para progredir, e isso iniciará uma luta com os Mestres de qualquer maneira.",
+        "(Quando a luta começar, uma onda de óleo irá espalhar-se pela área inferior e gerar vazios de óleo.) As informações fornecidas acima estão desatualizadas. Na Edição Definitiva os blobs só aparecem depois que Gwydian usa Chain Lightning. Se você mantê-lo controlado pela multidão, notará que os voidlings nunca aparecem. Você pode usar esse conhecimento para facilitar a luta se não se importar com a EXP extra e o saque que você obteria ao matar os voidlings primordiais.)",
+        "Na próxima curva, vazios de óleo primordial também aparecerão, tornando as coisas mais complicadas. No próximo turno, voidlings de fogo primordiais (e voidlings de fogo menores) também aparecerão. Esses voidlings primordiais, embora mais fortes que os menores, não podem saltar óleo (teletransportar-se), então se o chão estiver coberto de Necrofire, eles provavelmente morrerão antes mesmo de chegar até você, tornando-os inúteis se você estiver no topo da torre mais alta. Os voidlings de Fogo, na verdade, curam-se das superfícies de Fogo (mas são terrivelmente fracos para feitiços de água como Winter Blast), mas no final das contas, se você estiver no topo da torre mais alta, eles ainda levarão uma eternidade para chegar até você, dando-lhe bastante tempo para prepará-los ou matá-los de longe. Eles podem lançar feitiços de longo alcance, mas não são uma ameaça tão significativa. Se você tiver um arqueiro, também poderá ganhar um grande bônus com a habilidade Huntsman atacando no topo da torre mais alta, tornando as coisas mais fáceis. Além disso, se você tiver um problema com Gwydian correndo em Necrofire para matar blobs, será mais fácil se todo o seu grupo estiver no topo, forçando os blobs a pularem para sua localização, então tudo que você precisa fazer é curá-lo e lançar Armor of Frost nele, mas não deve ser necessário muito esforço para mantê-lo vivo. Portanto, para obter melhores resultados, é melhor voar ou teletransportar seu grupo para o topo da estrutura de madeira (onde Gwydian está pendurado) o mais rápido possível e preparar feitiços de cura e chuva Hydrosophist (Abençoar também pode ser útil para virar o terreno a seu favor), e então abastecer-se e matar toda a resistência. Se os voidlings menores tentarem saltar para sua localização, certifique-se de que eles sejam eliminados rapidamente (e talvez deixe 1 ou 2 vivos para que Gwydian possa se concentrar neles) para que eles não espalhem o óleo/fogo por onde você está.",
+        "Uma estratégia adicional é usar chuva nos voidlings para permitir que eles criem Vapor Amaldiçoado (uma vez que não tenham armadura física) e a cura do fogo será totalmente negada.",
+        "Quanto aos Mestres, eles provavelmente correrão em necrofire, tentando matar os voidlings, mas falharão no processo, então eles não são uma grande ameaça. A única pessoa que poderia representar um problema seria o Mago Branco Jonathan, empoleirado no topo da torre junto com Gwydian, então derrubá-lo constantemente e acabar com ele deveria ser considerado uma prioridade. De qualquer forma, esmague todos eles e você ganhará 14.975XP por mestre morto, junto com 20.775XP para o Magíster Branco Jonathan. Os voidlings, infelizmente, não dão nenhum XP, mas os voidlings Primordiais deixam bons itens, além de dar 7500XP cada.",
+        "Segredo: Você pode pular completamente a luta com os Voidlings teletransportando Gwydian para longe de onde ele está pendurado. No entanto, fazer isso perderá o saque e o XP perdidos dos Voidlings.",
+        "Você também pode teletransportar Gwydian para uma das tendas em frente a onde a Intendente Anna está sentada. Posicione uma caixa ou baú na frente da entrada da tenda antes do início da luta e teletransporte-o para lá quando ele estiver solto. Você provavelmente terá que lutar contra Anna antes desta luta, pois isso pode agredi-la e trazê-la para a batalha já lotada.",
+        "Depois de libertar Gwydian, volte para a casa de sua família e você verá uma reunião chorosa. Gwydian falará com você e lhe dará um livro de habilidades fonte, \"Mortal Blow\", como agradecimento. Você também receberá 18.700 XP (7.500 XP se estiver no patch XP redimensionado) e uma opção de recompensa de saque.",
+        "Neste ponto, basta usar o waypoint para se teletransportar de volta para Bosque do Claustro e reportar-se a Hannag. Hannag irá lhe ensinar o domínio da fonte, aumentando o máximo de sua fonte em 1 (aceitar o ponto de fonte de Hannag causará a perda permanente de Amigo dos Animais), ou ela simplesmente \"alcançará um portal\" e lhe dará um livro de habilidade de fonte se o máximo de sua fonte já for 3. De qualquer forma, você receberá 37.400XP (sem XP no patch redimensionado de XP) e a missão será concluída. A outra missão, “Janela de Oportunidade”, também está vinculada a esta missão, portanto será concluída também."
+      ],
+      "tips": []
+    },
+    "the-elven-seer": {
+      "summary": "O Elven Seer é uma missão em Divinity: Original Sin 2. Você deve ajudar Saheila a escapar do cativeiro dos Lobos Solitários a mando de sua mãe, Tovah.",
+      "objectives": [
+        "Resgate Saheila da serraria"
+      ],
+      "steps": [
+        "No acampamento élfico temporário (ao sul da Serraria Abandonada - (X:508 Y:317), se você não provocar os elfos, Tovah pedirá que você ajude a resgatar Saheila, que presumivelmente foi capturada pelos Lobos Solitários e mantida como refém lá. Se você matou Saheila em Fort Joy no início, você receberá a missão Vingança pelos Derrotados.",
+        "Depois de falar com Tovah, você precisará matar Roost e então exfiltrar Saheila com segurança da Serraria de volta ao acampamento élfico para completar a missão.",
+        "Roost está localizado no segundo andar da serraria, acompanhado por dois besteiros e dois lobos. Depois de matar Roost com sucesso, todos os outros Lobos Solitários do lado de fora se tornarão hostis. Você precisará matar todos eles ou tentar fugir, embora seja quase impossível fazer isso sem confronto.",
+        "❗ Nota: NÃO tente apenas desviar para um waypoint seguro na tela do mapa. Saheila será deixada sozinha; você precisa acompanhá-la especificamente para fora da serraria a pé. Existe uma solução alternativa: enquanto estiverem agrupados, teletransporte-se para o Dama Vingadora Waypoint e use o barco para retornar à Costa do Ceifador. Sahelia aparecerá na costa com você e a missão será concluída.❗",
+        "Segredo: Se você usar a Visão Espiritual, muitos espíritos mortos aparecerão ao redor da serraria, agradecendo por matá-los e dando-lhe toneladas de experiência para cada um.",
+        "Como recompensa, Saheila ensinará você a dominar a Essência (aumentar seu máximo de Pontos de Essência em um) no acampamento, ou o livro de habilidades Visão Distante se você já tiver capacidade para 3 pontos de fonte. Se Sebille estiver no seu time, Saheila revelará sua verdadeira identidade para ela e oferecerá a ela a oportunidade de se tornar o coração dos Scions.",
+        "É mais fácil construir relacionamento com os elfos no acampamento temporário se você tiver um personagem élfico, como Sebille, conversar com eles e escolher as opções que imitam suas ações.",
+        "Se você fizer Ifan ben-Mezd entrar na Serraria, você ganhará passagem imediata para todo o seu grupo, permitindo que você explore livremente primeiro. Se você não o tiver em seu grupo, você precisará de um personagem élfico (por exemplo, Sebille) para conversar com os guardas para conseguir passagem para a serraria.",
+        "Se você não tentar sair correndo com Saheila, você pode evitar acionar os Lobos Solitários no portão principal imediatamente, permitindo que você trate o encontro como um cenário de combate de duas ondas, permitindo, por exemplo, usar um saco de dormir se você trouxe um."
+      ],
+      "tips": []
+    },
+    "an-eye-for-an-eye": {
+      "summary": "Olho por Olho é uma Missão em Divinity: Original Sin 2. Uma breve descrição vai aqui.",
+      "objectives": [
+        "Fale com o Espírito de um Mago Idoso. Ele é quem está na plataforma ao lado de Deadeye.",
+        "Mate o Olho Morto.",
+        "Volte ao espírito."
+      ],
+      "steps": [
+        "Se você lançar Visão Espiritual na Abandoned Sawmill, você encontrará o espírito de um mago idoso. Ele pede sua ajuda para se vingar do arqueiro Lone Wolf que o matou, Deadeye. Depois de conseguir matar Deadeye (e provavelmente outros Lobos Solitários, já que isso provavelmente irá antagonizá-los também), retorne ao espírito para receber sua recompensa.",
+        "Observe que a recompensa é concedida na forma de um feitiço aprendido, não de um livro de feitiços, então certifique-se de iniciar uma conversa com ele por meio do personagem ao qual você gostaria que recebesse a habilidade.",
+        "Existem diferentes recompensas:",
+        "Diga a ele que você gosta de expor suas queixas. (Pico de pressão)",
+        "Gosto de espalhar a dor. (Resfriamento Global)",
+        "Diga a ele que você missão um poder que abale a terra (Terremoto)",
+        "Reivindique sua taxa na Essência, dele. (Dá a você um Ponto de Essência temporário +1)"
+      ],
+      "tips": [
+        "Se você já matou Deadeye antes de falar com o espírito, ele simplesmente lhe dará a recompensa."
+      ]
+    },
+    "bitter-tonic": {
+      "summary": "Um Tônico Amargo é uma missão em Divinity: Original Sin 2. Uma breve descrição vai aqui.",
+      "objectives": [
+        "Mate Snakeroot e reporte-se ao Widowmaker"
+      ],
+      "steps": [
+        "Lance Visão Espiritual na serraria e você encontrará o espírito de um lagarto chamado Black Widowmaker - um renomado envenenador de Lobo Solitário. Ele próprio foi levado a consumir veneno por um companheiro Lone Wolf, Snakeroot. Ele a quer morta.",
+        "Você pode consumir o espírito do Black Windowmaker ou matar o Snakeroot. Peça a recompensa se você ajudou o Black Widowmaker."
+      ],
+      "tips": [
+        "???",
+        "???"
+      ]
+    },
+    "finders-fee": {
+      "summary": "\"Taxa de Comissão é uma missão em Divinity: Original Sin 2\" . Uma breve descrição vai aqui.",
+      "objectives": [
+        "Mate Mummie Dearest e entregue sua cabeça aos paladinos."
+      ],
+      "steps": [
+        "Lance Visão Espiritual na serraria dos lobos solitários. Então fale com o Paladin Everheart's Spirit.",
+        "Depois de coletar a cabeça de Mummie Dearest, entregue-a ao Paladino Thom Hardwin em Bridgehead.",
+        "Comer a cabeça de um elfo não confere bônus e impede que a missão seja concluída."
+      ],
+      "tips": [
+        "???",
+        "???"
+      ]
+    },
+    "no-laughing-matter": {
+      "summary": "\"Sem Motivo para Rir é uma missão em Divinity: Original Sin 2\" . Uma breve descrição vai aqui.",
+      "objectives": [
+        "Encontre Mudbarrow com Visão Espiritual (X:480 Y:446).",
+        "Descubra a localização do tesouro questionando Slumberjack enquanto ele dorme.",
+        "Diga ao Mudbarrow que você encontrou o tesouro e vá descansar agora."
+      ],
+      "steps": [
+        "Se você lançar Visão Espiritual na serraria no prédio mais à esquerda, você encontrará um espírito chamado Mudbarrow. Ele quer que você interrogue um Lobo Solitário adormecido para localizar um baú que ela escondeu depois de matá-lo.",
+        "Questione Slumberjack na serraria sobre a localização do saque e depois mate-a. (Se você já a matou antes de falar com Mudbarrow, esta missão não pode ser concluída normalmente.)",
+        "Depois, vá para o local revelado com inteligência alta (18+) e então desenterre o baú e saqueie-o. Volte para Mudbarrow depois de terminar para dizer a ele para seguir em frente, e ele irá recompensá-lo com EXP e ouro.",
+        "Nota: Se você matou Slumberjack antes de interrogá-la, a localização do baú é encontrada ao longo da costa, na água, a oeste do prédio de Mudbarrow. (X:458 Y:447)"
+      ],
+      "tips": []
+    },
+    "old-flames": {
+      "summary": "Antigas Paixões é uma missão em Divinity: Original Sin 2. Uma breve descrição vai aqui.",
+      "objectives": [
+        "Faça Firewater dizer o nome de Edie"
+      ],
+      "steps": [
+        "Lance Visão Espiritual para ver o espírito de uma mulher chamada Edie Engrym na serraria (X:500 Y:416). Ela foi morta por seu ex-amante, Firewater, como parte de sua iniciação nos Lobos Solitários. Ela agora quer ouvi-lo dizer o nome dela, para lhe dar um certo grau de encerramento.",
+        "Faça Firewater dizer o nome de Edie e peça uma recompensa a Edie."
+      ],
+      "tips": [
+        "???",
+        "???"
+      ]
+    },
+    "press-ganged": {
+      "summary": "Sob Ameaça é uma missão em Divinity: Original Sin 2. Uma breve descrição vai aqui.",
+      "objectives": [
+        "Mate os lobos solitários e convide Corbin Day para Dama Vingadora."
+      ],
+      "steps": [
+        "Você conheceu um flecheiro chamado Corbin Day no acampamento dos Lobos Solitários. Ele foi forçado por Roost Anlon a trabalhar para eles.",
+        "Depois de matar os lobos solitários. Fale com Corbin e convide-o para Dama Vingadora."
+      ],
+      "tips": [
+        "Desbloqueie a missão conversando com Corbin Day antes de lutar contra Roost e diga que ele não parece um lobo solitário."
+      ]
+    },
+    "the-barks-bite": {
+      "summary": "\"Casca Ferida é uma missão em Divinity: Original Sin 2\" . Uma breve descrição vai aqui.",
+      "objectives": [
+        "Fale com o registro.",
+        "Encontre o capataz.",
+        "Drene a fonte do capataz.",
+        "Reporte ao log."
+      ],
+      "steps": [
+        "Lance Visão Espiritual na serraria e você poderá ver o espírito do espírito de um elfo contido em uma floresta viva. Ele pede que você o ajude a se vingar do espírito do capataz da serraria.",
+        "O espírito do ex-chefe da serraria está localizado em um túmulo localizado em X478,Y:374, a sudoeste da ponte para a serraria, e está marcado em seu mapa. Cave as sepulturas para revelá-lo. Lance Essência Vampirism nele para matá-lo. (Você pode aprender a habilidade em Despertar Poderoso)",
+        "Volte para a floresta para completar a missão. Você receberá 10.400XP e um escudo exclusivo chamado “Livewood Shield”."
+      ],
+      "tips": []
+    },
+    "unlikely-lovers": {
+      "summary": "\"Amantes Improváveis ​​é uma Missão em Divinity: Original Sin 2\" .",
+      "objectives": [
+        "Mate o Prenúncio da Perdição para Almira"
+      ],
+      "steps": [
+        "Encontre Almira em uma casa em ruínas em Paradise Downs e concorde em escoltar o casal para um local seguro ou matar o Precursor da Perdição por ela.",
+        "O Harbinger está localizado no canto nordeste do mapa. Mate-o e aos Mestres zumbificados e depois reporte-se a Almira.",
+        "Para escoltar o casal até um local seguro, você precisará falar algumas vezes com Almira. Diga a ela que você encontrará um caminho para a segurança e, em seguida, inicie uma nova conversa com ela e diga que o caminho está livre. Nesse ponto, você poderá acompanhar Almira e Mihaly – eles seguirão seus personagens.",
+        "Você pode deixar Almira beijar você para lhe dar mais pontos de origem ou um item como recompensa. Se você recusar seus avanços, ela e Mihaly se tornarão hostis e atacarão seu grupo.",
+        "Se você concordou com o beijo, ela seguirá com outra missão, Pedido de Almira."
+      ],
+      "tips": [
+        "A decisão de escoltar ou matar deve ser tomada durante a conversa inicial.",
+        "???"
+      ]
+    },
+    "shroud-of-the-voidwoken": {
+      "summary": "\"Harbinger of Doom é um inimigo em Divinity: Original Sin 2\" . O Harbinger of Doom é uma criatura Criaturas do Vazio convocada durante a tentativa de Hannag de escapar dos Mestres. Ele emergiu do solo para desencadear o caos em Paradise Downs, matando todos os fazendeiros e mestres da área. Os magísteres foram posteriormente ressuscitados como seus asseclas, e o Precursor é responsável pela decadência que permeia a região.",
+      "objectives": [
+        "Avancar a missão Shroud of the Criaturas do Vazio."
+      ],
+      "steps": [
+        "Consulte a página de origem para detalhar Shroud of the Criaturas do Vazio."
+      ],
+      "tips": [
+        "Outras notas e dicas para Harbinger of Doom estão aqui."
+      ]
+    },
+    "the-secrets-of-bloodmoon-island": {
+      "summary": "Os segredos da Ilha Bloodmoon é uma missão em Divinity: Original Sin 2. Entrando na Ilha Bloodmoon, há sangue e carnificina por toda parte. Que segredos esta ilha guarda?",
+      "objectives": [
+        "Saiba como o Anel Negro tentou passar pela Névoa da Morte que cerca a Ilha da Lua Sangrenta.",
+        "Fale com o Advogado.",
+        "Encontre a entrada do Arquivo.",
+        "Descubra e desperte o espírito da Árvore Ancestral, Eleanessa.",
+        "Diga a Jahan o nome do Arquidemônio, Adramahlikh."
+      ],
+      "steps": [
+        "Esta missão pode ser adquirida após aprender sobre a tentativa do Anel Negro de passar pela névoa mortal que cerca a Ilha da Lua Sangrenta. Informações podem ser encontradas sobre os cadáveres do Black Ring na ilha. Após entrar na Ilha Bloodmoon, vá até o local listado na imagem abaixo; é a entrada do Arquivo, coordenadas aproximadas X:367, Y:461 no nordeste da ilha. Você precisará de pelo menos 22 inteligência para localizar o monte de terra. Se você não tiver inteligência suficiente, Peace of Mind pode ajudá-lo; alternativamente, simplesmente usar a pá enquanto estiver no local também revelará a escotilha.",
+        "Uma vez dentro dos Arquivos, você ganhará imediatamente 50.575XP. Você também pode lançar Visão Espiritual e falar com o espírito do Arquivista aqui. Não importa a opção de diálogo escolhida, você ganhará 14.450XP. Procure nos Arquivos o Diário do Arquivista e leia-o para descobrir que o nome da Árvore Ancestral é Eleanessa.",
+        "Caminhe para o norte dentro do Arquivo e você descobrirá que a parede à frente é na verdade uma porta escondida (você precisará de um pouco de inteligência para identificá-la). Pegue a Lâmina Incomum aqui por 50.000XP. Se você interagir com ele como um Lagarto, será capaz de entender as palavras da lâmina. Há também um baú Tenebrium trancado aqui que irá drenar 1 Ponto de Essência do seu personagem a cada interação. Se você abri-lo, encontrará uma pirâmide de teletransporte verde dentro do baú. Observe que apenas clicar com o botão esquerdo no baú para interagir com ele apenas drenará um ponto de origem e produzirá um comentário do seu personagem.",
+        "Segredo: Na verdade, há um baú escondido no mapa que você pode teletransportar para saquear. Se você consultar a captura de tela abaixo, verá exatamente qual orientação a câmera precisa ter para selecionar o baú com sucesso. A distribuição também pode ajudar nisso, pois pode ser muito difícil identificar o local exato necessário para teletransportar o baú.",
+        "A Árvore Ancestral pode estar localizada no centro da Ilha da Lua Sangrenta, mas é cercada por magos do Anel Negro que irão atacá-lo assim que avistar se você não passar no teste de fala. Chegar muito perto da árvore fará com que eles ataquem. É recomendado iniciar a missão The Advocate e matar todos eles para obter grandes quantidades de XP.",
+        "Você não pode falar com a Árvore Ancestral a menos que o Advogado tenha sido morto. Matá-lo também faz parte da missão \"A Hunter of Wicked Things\", sendo recomendado fazer isso em conjunto com esta missão.",
+        "Mate o Advogado e lance Visão Espiritual para falar com a Árvore Ancestral. Invoque seu nome (Eleanessa) e ele começará a falar seriamente com você, agradecendo por aliviar sua dor. Você ganhará 66200XP por invocar o nome da árvore. A árvore então pede para você matar o Doutor Daeva, que está possuído por um poderoso arquidemônio chamado Adramahlikh (esta missão inicia outra: Doctor's Orders).",
+        "Depois de falar com a Árvore, retorne ao Espírito de um Peregrino Élfico (x194,y413) e diga a ele que você sabe o nome da árvore. Você receberá XP por fechar esta missão (“O Druida”).",
+        "Esta missão terminará ao ir para a praça em Arx após derrotar o médico."
+      ],
+      "tips": []
+    },
+    "the-forgotten-and-the-damned": {
+      "summary": "Os Esquecidos e os Amaldiçoados é uma Missão em Divinity: Original Sin 2. Ao encontrar várias Esculturas Flamejantes na Ilha da Lua Sangrenta, você tem a sensação de que elas escondem tesouros abaixo delas. No entanto, eles não parecem se mover quando você tenta movê-los. Como você superará esse obstáculo?",
+      "objectives": [
+        "Aprenda o hino \"A Domada do Fogo Sagrado\".",
+        "Descubra esculturas em chamas na Ilha Bloodmoon.",
+        "Aprenda que o hino do Sumo Sacerdote permite que você entre nos cofres.",
+        "Cante o hino às esculturas.",
+        "Entre nos cofres."
+      ],
+      "steps": [
+        "Na Ilha Bloodmoon, haverá uma Escultura Flamejante voltada para o acampamento do demônio. Você pode interagir com a estátua para adquirir esta missão. Você também pode adquirir esta missão pegando o livro “A Domada do Fogo Sagrado” e lendo-o como um Acadêmico.",
+        "Existem 3 esculturas na Ilha Bloodmoon. Para ativá-los, você precisará ler um livro chamado “A Domada do Fogo Sagrado”. Este livro é chamado de \"Hinário Ornamentado\" antes de você decifrá-lo, e você pode encontrar um nestes lugares:",
+        "Dentro da casa de Jahan.",
+        "Os Arquivos na localização nordeste da ilha.",
+        "Em um dos corpos dos mestres do Anel Negro perto da árvore ancestral.",
+        "Você precisará de um personagem com a tag Scholar para decifrar o hino do livro. Ler o livro como um estudioso renderá 14.450XP. Antes de entrar no cofre, no entanto, certifique-se de ir primeiro para o norte da ilha e encontrar a Forja Antiga (coordenadas X:317, Y:479). Use a forja antiga para combiná-la e a barra de prata para criar uma haste de alavanca de prata. Você só precisa de 2 hastes de alavanca de prata no jogo, para os cofres 2 e 3. Barras de prata podem ser encontradas ao lado da forja e em um membro do Black Ring na cripta inacabada. Também deve haver um dentro de um vaso no cofre 3. Se por algum motivo você estiver lutando para encontrar as barras ou perdê-las, copos e taças de prata também podem ser usados ​​na forja antiga para criar a haste da alavanca, outros itens \"Silver X\" também podem funcionar.",
+        "Existem 3 cofres espalhados pela parte sul da ilha, perto do acampamento do demônio. Use o hino para destruir as estátuas e entrar no cofre. As missões Delusions of Grandeur e Sweet Shackles of Pain exigem que você conserte a chave com o Silver Lever Shaft. Mais detalhes estão listados abaixo para cada cofre individual."
+      ],
+      "tips": []
+    },
+    "hide-and-seek": {
+      "summary": "Hide & Seek é uma missão em Divinity: Original Sin 2. Em Floresta Flutuante, duas crianças esperam preocupadas pelo amigo. O que aconteceu com ele?",
+      "objectives": [
+        "Fale com Harriet e Ben.",
+        "Encontre o tubarão e mate-o.",
+        "Coma a perna ensanguentada como um elfo.",
+        "Volte para as crianças para receber uma recompensa."
+      ],
+      "steps": [
+        "Em Floresta Flutuante, fale com as duas crianças perto das docas (X:331 Y:89), Ben Buttons e Harriet. Você descobrirá que o amigo deles, Joe, tentou nadar até Fort Joy, mas desapareceu. Eles estão preocupados com a segurança dele.",
+        "Viaje para a área mais ao sul de todo o mapa (X:456 Y: -45, logo à esquerda de onde você desembarcou pela primeira vez na ilha) para encontrar um tubarão que não quer voltar para a água por medo do Criaturas do Vazio. Acabe com seu sofrimento e saqueie-o para obter uma Perna Ensanguentada. Faça um elfo comer a perna para ver as memórias de Joe, que tentou nadar, mas infelizmente foi arrastado para as profundezas por um \"torno dentado\", provavelmente o tubarão.",
+        "Se você não tem um personagem Élfico, use a Máscara do Metamorfo de Fane para se transformar em um e depois coma a perna para obter as memórias e complete a missão da mesma maneira.",
+        "Volte para as crianças para informá-las sobre o destino de Joe. Você receberá alguns itens comuns e a missão será encerrada."
+      ],
+      "tips": []
+    }
+  },
+  "failed": []
+}
